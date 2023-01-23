@@ -2,7 +2,7 @@
 Custom cards separate by category as shown below.
 
 #### Original Archetype
-* "Nethersea" - Archetype based of Seaborn monster from **[Arknight](https://www.arknights.global/)** game, **[Stultifera Navis](https://www.arknights.global/news/174)** ones to be excat
+* [Nethersea](https://github.com/banyspy/EdoproCustomCards/wiki/Nethersea) - Archetype based of Seaborn monster from **[Arknight](https://www.arknights.global/)** game, **[Stultifera Navis](https://www.arknights.global/news/174)** ones to be excat
 
 #### Support for existed Archetype
 * "Traptrix" - Traptrix are Insect/Plant archetype that utilize "Hole" normal trap cards, they have midrange playstyle
