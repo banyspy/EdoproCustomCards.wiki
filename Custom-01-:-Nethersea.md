@@ -30,7 +30,7 @@ Nethersea Predator **[400100200]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
 ATK 1900 DEF 900<br/>
 
-**[1]** *to be added*
+**[1]** While this card is in your hand(Quick Effect): You can tribute 1 "Nethersea" card from your hand or field except this card, and if you do, Special summon 1 "Nethersea" monster from your hand or GY, except the tributed monster.
 
 **[2]** *to be added*
 
@@ -48,7 +48,7 @@ ATK 1800 DEF 1000<br/>
 
 **[1]** While this card is in your hand(Quick Effect): You can tribute 1 "Nethersea" card from your hand or field except this card, and if you do, destroy 1 card on the field, OR 1 "Nethersea" monster from your deck.
 
-**[2]** *to be added*
+**[2]** This card can attacks all monster your opponent control, once each.
 
 **[3]** *to be added*
 
@@ -78,7 +78,7 @@ Nethersea Swarmcaller **[400100500]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
 ATK 800 DEF 3000<br/>
 
-**[1]** To tribute summon this card face-up, you can tribute "Nethersea" card in your hand or field instead except "Nethersea Brandguider".
+**[1]** To tribute summon this card face-up, you can tribute "Nethersea" card in your hand or field instead except "Nethersea Swarmcaller".
 
 **[2]** While this card is in your hand(Quick Effect): After this effect resolves, Immediately tribte summon this card.
 
@@ -94,7 +94,7 @@ Nethersea Reefbreaker **[400100600]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
 ATK 2500 DEF 1500<br/>
 
-**[1]** To tribute summon this card face-up, you can tribute "Nethersea" card in your hand or field instead except "Nethersea Brandguider".
+**[1]** To tribute summon this card face-up, you can tribute "Nethersea" card in your hand or field instead except "Nethersea Reefbreaker".
 
 **[2]** While this card is in your hand(Quick Effect): After this effect resolves, Immediately tribte summon this card.
 
