@@ -50,7 +50,7 @@ ATK 1800 DEF 1000<br/>
 
 **[2]** This card can attacks all monster your opponent control, once each.
 
-**[3]** *to be added*
+**[3]** Once per turn, if other "Nethersea" monster is summoned: You can target 1 card on the field; banish it.
 
 **[4]** If this card is destroyed, tributed, or sent to GY: You can special summon 1 "Nethersea token" (Aqua/WATER/Level 1/ATK 0/DEF 2500).
 
@@ -82,7 +82,7 @@ ATK 800 DEF 3000<br/>
 
 **[2]** While this card is in your hand(Quick Effect): After this effect resolves, Immediately tribte summon this card.
 
-**[3]** *to be added*
+**[3]** While face-up on the field, "Nethersea" card's activation and effect in your possession cannot be negated
 
 **[4]** If this card is destroyed, tributed, or sent to GY: You can special summon 1 "Nethersea token" (Aqua/WATER/Level 1/ATK 0/DEF 2500).
 
@@ -107,11 +107,11 @@ You can only activate **[1]** and **[4]** effect of "Nethersea Brandguider" once
 ![The Endspeaker](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true)
 
 The Endspeaker **[400100700]**<br/>
-Level 1 Aqua WATER Effect Monster<br/>
+Level 1 Aqua WATER Effect **Tuner** Monster<br/>
 ATK 0 DEF 0<br/>
 *This card is always a "Nethersea" card*<br/>
 
-**[1]** *to be added*
+**[1]** You can target 1 "Nethersea" monster from your GY, except "The Endspeaker" and "The Endspeaker, Will of We Many"; banish it, and if you do, until the End Phase, replace this effect with banished monster's original effect, This card's original ATK/DEF/level become that of the banished monster.
 
 **[2]** *to be added*
 
@@ -129,6 +129,8 @@ ATK 4000 DEF 4000<br/>
 *This card is always a "Nethersea" card*<br/>
 
 This card in your hand or GY can be immediately special summon upon chain link ended, OR monster(s) summoned successfully (except during chain link) by tribute any number of "Nethersea token" on your side of the field, it  gains effect of "Nethersea"monsters that special summon the tokens that this card tribute to summon this way, then, you can gains 1000 LP for each token tribute for this summon.<br/>
+
+**[1]** This card's special summon cannot be negated.<br/>
 
 You can only special summon "The Endspeaker, Will of We Many" once per turn this way.<br/>
 
