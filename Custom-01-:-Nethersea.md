@@ -143,3 +143,12 @@ Quick-play Spell<br/>
 **[2]** If this card is sent to GY by card effect, tributed or destroy: you can shuffle 3 "Nethersea" cards except "Nethersea Communication" from your GY and/or that is banished, into the deck, and if you do, draw 1 card. You can only use this effect of "Nethersea Communication" once per turn.<br/>
 
 You can only activate 1 "Nethersea Communication" once per turn.<br/>
+
+*Pic will be added later*<br/>
+
+Nethersea Approaching **[400101000]**<br/>
+Quick-play Spell<br/>
+
+Special summon 1 "Nethersea" monster from your hand or GY, but destroy it at the end phase.
+
+You can only activate 1 "Nethersea Approaching" once per turn.
