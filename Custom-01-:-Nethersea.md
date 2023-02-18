@@ -9,7 +9,7 @@ Archetype has high flexibility and versatile. Being able to use their effect and
 ## Cards list
 
 <p align="center">
-  <img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100100.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100100.png?raw=true">
 </p>
 
 Nethersea Founder **[400100100]**<br/>
@@ -27,7 +27,7 @@ ATK 1600 DEF 1500<br/>
 You can only activate **[1]** and **[4]** effect of "Nethersea Founder" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true">
 </p>
 
 Nethersea Predator **[400100200]**<br/>
@@ -45,7 +45,7 @@ ATK 1900 DEF 900<br/>
 You can only activate **[1]** and **[4]** effect of "Nethersea Predator" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true">
 </p>
 
 Nethersea Spewer **[400100300]**<br/>
@@ -63,7 +63,7 @@ ATK 1800 DEF 1000<br/>
 You can only activate **[1]** and **[4]** effect of "Nethersea Spewer" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true">
 </p>
 
 Nethersea Brandguider **[400100400]**<br/>
@@ -83,7 +83,7 @@ ATK 2500 DEF 1500<br/>
 You can only activate **[1]** and **[5]** effect of "Nethersea Brandguider" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true">
 </p>
 
 Nethersea Swarmcaller **[400100500]**<br/>
@@ -101,7 +101,7 @@ ATK 800 DEF 3000<br/>
 You can only activate **[1]** and **[4]** effect of "Nethersea Swarmcaller" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true">
 </p>
 
 Nethersea Reefbreaker **[400100600]**<br/>
@@ -119,7 +119,7 @@ ATK 2500 DEF 1500<br/>
 You can only activate **[1]** and **[4]** effect of "Nethersea Brandguider" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true">
 </p>
 
 The Endspeaker **[400100700]**<br/>
@@ -135,7 +135,7 @@ If you control no monster, or you control "Nethersea" monster, you can special s
 You can only activate **[1]** and **[2]** effect of "The Endspeaker" once per turn.
 
 <p align="center">
-<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true">
 </p>
 
 The Endspeaker, Will of We Many **[400100800]**<br/>
