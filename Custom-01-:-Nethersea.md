@@ -151,7 +151,9 @@ You can only special summon "The Endspeaker, Will of We Many" once per turn this
 
 You can only activate ⓶ effect of "The Endspeaker, Will of We Many" once per turn.<br/>
 
-*Pic will be added later*<br/>
+<p align="center">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100900.png?raw=true">
+</p>
 
 Nethersea Communication **[400100900]**<br/>
 Quick-play Spell<br/>
@@ -163,7 +165,9 @@ Quick-play Spell<br/>
 You can only activate ⓶ effect of "Nethersea Communication" once per turn.<br/>
 You can only activate 1 "Nethersea Communication" per turn.<br/>
 
-*Pic will be added later*<br/>
+<p align="center">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101000.png?raw=true">
+</p>
 
 Nethersea Approaching **[400101000]**<br/>
 Quick-play Spell<br/>
@@ -175,7 +179,9 @@ Quick-play Spell<br/>
 You can only activate ⓶ effect of "Nethersea Approaching" once per turn.<br/>
 You can only activate 1 "Nethersea Approaching" per turn.<br/>
 
-*Pic will be added later*<br/>
+<p align="center">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101100.png?raw=true">
+</p>
 
 Nethersea Hivemind **[400101100]**<br/>
 Continuous Trap<br/>
@@ -188,7 +194,9 @@ Continuous Trap<br/>
 
 You can only use ⓶, ⓷ and ⓸ effect of "Nethersea Hivemind" once per turn.<br/>
 
-*Pic will be added later*<br/>
+<p align="center">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101200.png?raw=true">
+</p>
 
 Nethersea Evolution Discharge **[400101200]**<br/>
 Counter Trap<br/>
