@@ -4,7 +4,7 @@ Cards that arn't meant to be used as a fair or ordinary card. Depending on the c
 ## Cards list
 
 <p align="center">
-  <img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/999000100.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/999000100.png?raw=true">
 </p>
 
 Contingency Contract **[999000100]**<br/>
@@ -15,7 +15,7 @@ Remove this card from the Duel immediately, then draw 1 card if this card was in
 More information: *This page will be made later*
 
 <p align="center">
-  <img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/999000200.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/999000200.png?raw=true">
 </p>
 
 FTK **[999000200]**<br/>
