@@ -8,7 +8,9 @@ Archetype has high flexibility and versatile. Being able to use their effect and
 
 ## Cards list
 
-![Nethersea Founder](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100100.png?raw=true)
+<p align="center">
+  <img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100100.png?raw=true">
+</p>
 
 Nethersea Founder **[400100100]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
@@ -24,7 +26,9 @@ ATK 1600 DEF 1500<br/>
 
 You can only activate **[1]** and **[4]** effect of "Nethersea Founder" once per turn.
 
-![Nethersea Predator](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true">
+</p>
 
 Nethersea Predator **[400100200]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
@@ -40,7 +44,9 @@ ATK 1900 DEF 900<br/>
 
 You can only activate **[1]** and **[4]** effect of "Nethersea Predator" once per turn.
 
-![Nethersea Spewer](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true">
+</p>
 
 Nethersea Spewer **[400100300]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
@@ -56,7 +62,9 @@ ATK 1800 DEF 1000<br/>
 
 You can only activate **[1]** and **[4]** effect of "Nethersea Spewer" once per turn.
 
-![Nethersea Brandguider](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true">
+</p>
 
 Nethersea Brandguider **[400100400]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
@@ -74,7 +82,9 @@ ATK 2500 DEF 1500<br/>
 
 You can only activate **[1]** and **[5]** effect of "Nethersea Brandguider" once per turn.
 
-![Nethersea Swarmcaller](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true">
+</p>
 
 Nethersea Swarmcaller **[400100500]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
@@ -90,7 +100,9 @@ ATK 800 DEF 3000<br/>
 
 You can only activate **[1]** and **[4]** effect of "Nethersea Swarmcaller" once per turn.
 
-![Nethersea Reefbreaker](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true">
+</p>
 
 Nethersea Reefbreaker **[400100600]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
@@ -106,7 +118,9 @@ ATK 2500 DEF 1500<br/>
 
 You can only activate **[1]** and **[4]** effect of "Nethersea Brandguider" once per turn.
 
-![The Endspeaker](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true">
+</p>
 
 The Endspeaker **[400100700]**<br/>
 Level 1 Aqua WATER Effect **Tuner** Monster<br/>
@@ -120,7 +134,9 @@ If you control no monster, or you control "Nethersea" monster, you can special s
 
 You can only activate **[1]** and **[2]** effect of "The Endspeaker" once per turn.
 
-![The Endspeaker, Will of We Many](https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true)
+<p align="center">
+<img src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true">
+</p>
 
 The Endspeaker, Will of We Many **[400100800]**<br/>
 Level 12 Aqua WATER Effect Monster<br/>
