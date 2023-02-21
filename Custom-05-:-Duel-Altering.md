@@ -14,6 +14,8 @@ Remove this card from the Duel immediately, then draw 1 card if this card was in
 
 More information: *This page will be made later*
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/999000200.png?raw=true">
 </p>
