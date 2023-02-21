@@ -25,6 +25,8 @@ ATK 1600 DEF 1500<br/>
 
 You can only activate ⓵ and ⓹ effect of "Nethersea Founder" once per turn.<br/>
 
+***
+
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true">
 </p>
@@ -42,6 +44,8 @@ ATK 1900 DEF 900<br/>
 
 You can only activate ⓵ and ⓹ effect of "Nethersea Predator" once per turn.<br/>
 
+***
+
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true">
 </p>
@@ -58,6 +62,8 @@ ATK 1800 DEF 1000<br/>
 ⓹ If this card is destroyed, tributed, or sent to GY: You can special summon 1 "Nethersea token" (Aqua/WATER/Level 1/ATK 0/DEF 0). Token's controller cannot special summon monsters, except WATER Aqua/Thunder/Fish/Sea serpent monsters.<br/>
 
 You can only activate ⓵ and ⓹ effect of "Nethersea Spewer" once per turn.<br/>
+
+***
 
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true">
@@ -77,6 +83,8 @@ ATK 2500 DEF 1500<br/>
 
 You can only activate ⓶ and ⓺ effect of "Nethersea Brandguider" once per turn.
 
+***
+
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true">
 </p>
@@ -94,6 +102,8 @@ ATK 800 DEF 3000<br/>
 ⓺ If this card is destroyed, tributed, or sent to GY: You can special summon 1 "Nethersea token" (Aqua/WATER/Level 1/ATK 0/DEF 0). Token's controller cannot special summon monsters, except WATER Aqua/Thunder/Fish/Sea serpent monsters.<br/>
 
 You can only activate ⓶ and ⓺ effect of "Nethersea Swarmcaller" once per turn.<br/>
+
+***
 
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true">
@@ -113,6 +123,8 @@ ATK 2500 DEF 1500<br/>
 
 You can only activate ⓶ and ⓺ effect of "Nethersea Reefbreaker" once per turn.<br/>
 
+***
+
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true">
 </p>
@@ -130,6 +142,8 @@ If you control no monster, or you control "Umi", or control WATER Aqua monster, 
 ⓷ If this card is destroyed, tributed, or sent to GY: You can add 1 WATER Aqua monster, from your deck to your hand except "The Endspeaker"<br/>
 
 You can only activate ⓶ and ⓷ effect of "The Endspeaker" once per turn.
+
+***
 
 <p align="center">
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true">
@@ -151,6 +165,8 @@ You can only special summon "The Endspeaker, Will of We Many" once per turn this
 
 You can only activate ⓶ effect of "The Endspeaker, Will of We Many" once per turn.<br/>
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100900.png?raw=true">
 </p>
@@ -164,6 +180,8 @@ Quick-play Spell<br/>
 
 You can only activate ⓶ effect of "Nethersea Communication" once per turn.<br/>
 You can only activate 1 "Nethersea Communication" per turn.<br/>
+
+***
 
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101000.png?raw=true">
@@ -179,6 +197,8 @@ Quick-play Spell<br/>
 You can only activate ⓶ effect of "Nethersea Approaching" once per turn.<br/>
 You can only activate 1 "Nethersea Approaching" per turn.<br/>
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101100.png?raw=true">
 </p>
@@ -193,6 +213,8 @@ Continuous Trap<br/>
 ⓸ If this card is sent to GY by card effect, tributed or destroyed: you can set 1 "Umi" directly from your deck, except "Nethersea Hivemind", and if you do, it can be activated this turn.<br/>
 
 You can only use ⓶, ⓷ and ⓸ effect of "Nethersea Hivemind" once per turn.<br/>
+
+***
 
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101200.png?raw=true">
