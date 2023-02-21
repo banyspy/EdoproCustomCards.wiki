@@ -19,6 +19,8 @@ Cannot be normal summoned/set. Must special summon (from your hand) by banishing
 
 You can only activate ⓶ and ⓷  effect of "Malefic crystal wing synchro dragon" once per turn.
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/10102.png?raw=true">
 </p>
@@ -35,6 +37,8 @@ Cannot be normal summoned/set. Must special summon (from your hand) by banishing
 
 You can only activate ⓶ and ⓷ effect of "Malefic Adamancipator Risen - Dragite" once per turn.
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/10104.png?raw=true">
 </p>
@@ -50,6 +54,8 @@ Cannot be normal summoned/set. Must special summon (from your hand) by banishing
 ⓷ You can banish this card from your GY; add 1 "malefic" spell/trap from your deck to your hand.<br/>
 
 You can only activate ⓷ effect of "Malefic Fossil warrior skull bone" once per turn.<br/>
+
+***
 
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/10105.png?raw=true">
