@@ -1,5 +1,5 @@
 ## Overview
-
+Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** from **[This post](https://www.reddit.com/r/yugioh/comments/xa1a85/could_this_archetype_be_meta_setting_4_and_summon/)**. An archetype which theme is ancient sea monsters breaching (through a sea of set cards) from your hand to the field.
 
 ## Cards list
 
@@ -16,6 +16,8 @@ If you control at least 3 set card, you can special summon this card from your h
 ⓵ "Ancient Deep" Monsters you control gain 200 ATK/DEF for each set card on the field.<br/>
 ⓶ This card can attack all monster your opponent control.<br/>
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655361102.png?raw=true">
 </p>
@@ -31,6 +33,8 @@ If you control at least 4 set card, you can special summon this card from your h
 
 You can only use activate ⓶ effect of "Ancient Deep Shoni" once per turn.<br/>
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655361103.png?raw=true">
 </p>
@@ -45,6 +49,8 @@ If you control at least 3 set card, you can special summon this card from your h
 ⓶ If you control 1 or more set cards(Quick Effect): You can target 1 card on the field; destroy it.<br/>
 
 You can only use activate ⓶ effect of "Ancient Deep Tylo" once per turn.<br/>
+
+***
 
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655361104.png?raw=true">
@@ -62,6 +68,8 @@ ATK 1000 DEF 1500<br/>
 
 You can only summon WATER monster for the rest of duel you summon this card.
 
+***
+
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655361105.png?raw=true">
 </p>
@@ -73,6 +81,8 @@ Normal Spell<br/>
 ⓶ If this set card is destroyed by your opponent's effect: You can take 1 "Ancient Deep" monster from your deck, and either special summon it, or add it to your hand.<br/>
 
 You can only activate ⓵ and ⓶ effect of "Ancient Deep Fishing" once per turn.<br/>
+
+***
 
 <p align="center">
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655361106.png?raw=true">
