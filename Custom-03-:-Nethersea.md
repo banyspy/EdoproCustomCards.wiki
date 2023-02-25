@@ -2,10 +2,6 @@
 Nethersea is an Aqua-WATER archetype based that base on seaborn monster from **[Arknight](https://www.arknights.global/)** game, **[Stultifera Navis](https://www.arknights.global/news/174)** one to be exact.<br/>
 Archetype has high flexibility and versatile. Being able to use their effect and trigger them in various situation. Having tool to deal with opponent in various way. Boss monster that can inherit their archetype monster member effect in one big beater. They are one of the menaciest archetype to play against.
 
-*Cards effect and card pics are not complete right now*<br/>
-*So even the existing one can be change later, until it is confirmed to be finish*<br/>
-*However the direction of cards design should be as seen*<br/>
-
 ## Cards list
 
 <p align="center">
