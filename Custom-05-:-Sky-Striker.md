@@ -61,7 +61,7 @@ You can only Special Summon "Sky Striker Ace - Arashi" once per turn.<br/>
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655365014.png?raw=true">
 </p>
 
-Sky Striker Ace - Arashi **[655365014]**<br/>
+Sky Striker Ace - Chikara**[655365014]**<br/>
 Rank 4 Machine EARTH Xyz Monster<br/>
 ATK 1500 DEF 1500<br/>
 
@@ -71,4 +71,4 @@ You can also Xyz Summon this card by using an EARTH "Sky Striker Ace" Link Monst
 ⓵ Once per turn: You can detach 1 material from this card; excavate the top 3 cards of your Deck, and if you do, you can add 1 excavated "Sky Striker" card among them to your hand, also send the remaining cards to the GY. Otherwise, shuffle all excavated cards into the Deck.<br/>
 ⓶ A "Sky Striker Ace" monster that was Link Summoned using this card as material cannot be destroyed by card effects.<br/>
 
-You can only Special Summon "Sky Striker Ace-Chikara" once per turn.<br/>
+You can only Special Summon "Sky Striker Ace - Chikara" once per turn.<br/>
