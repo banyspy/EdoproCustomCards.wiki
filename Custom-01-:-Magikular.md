@@ -92,10 +92,10 @@ You can only active this effect of "Magikular ☆ Fredar" once per turn.<br/>
 ===================================<br/>
 [Monster Effect]<br/>
 (This card is also always treated as DARK monster)<br/>
-⓵ If this card is in your hand; You can send 1 spell/trap from your hand or your side of the field to GY and tribute monster in your hand and on your side of the field whose total levels equal or exceed to this card's level, then ritual summon this card.<br/>
+⓵ If this card is in your hand or face-up in Extra deck; You can send 1 spell/trap from your hand or your side of the field to GY and tribute monster in your hand and on your side of the field whose total levels equal or exceed to this card's level, then ritual summon this card.<br/>
 ⓶ If this card is ritual summoned, You can target 1 monster in your GY that cannot be normal summon/set; add it to your hand.<br/>
-⓷ During either player's turn(Quick Effect): You can return this card from your monster zone and 1 card your opponent control to control player's hand.<br/>
-⓸ You can target 1 "Magikular" monster you control; equip this card from your GY to that target.<br/>
+⓷ (Quick Effect): You can return this card from your monster zone and 1 card your opponent control to owner's hand.<br/>
+⓸ You can target 1 "Magikular" monster you control; equip this card from your GY or face-up in Extra deck to that target.<br/>
 ⓹ Monster that is equipped with this card gains this effect:<br/>
 ● Once per turn, You can make this gain ATK equal to all your other monster's ATK, and if you do, reduce all your other monster's ATK to 0.<br/>
 
