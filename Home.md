@@ -8,6 +8,7 @@ Custom cards separate by category as shown below.
 
 #### Support for existed Archetype
 * [**Malefic**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-04-:-Malefic) - Malefic is Archetype that consisted of monster that is "Sin" counterpart of other monster and special summon themselves by banish original counterpart.
+* [**Sky Striker**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-05-:-Sky-Striker) - Sky Striker is a control deck. Utilizing tag between monsters for effects and use extra monster zone. These card arts and their original effects are made by [**SlackerMagician**](https://www.deviantart.com/slackermagician), while I just script them.
 * [**Traptrix**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-06-:-Traptrix) - Traptrix is Insect/Plant archetype that utilize "Hole" normal trap cards, they have midrange playstyle.
 
 #### Miscellaneous
