@@ -1,5 +1,5 @@
 ## Overview
-Magikular is an archetype that made behind the idea of summon spell/trap and utilize them to help in battle. While monster can also become equip spell to strengthen the target and can be used as resource for effects, creating a dynamic gameplay.
+Magikular is an archetype that made behind the idea of summon spell/trap and utilize them to help in battle. While monster can also become equip spell to strengthen the target and can be used as resource for effects, creating a dynamic gameplay. Archetype also consist of DARK and LIGHT attribute, with Tuner monster, allow deck to utilize chaos-related staple and other extra deck access with help the deck broaden its play line and deck building too.
 
 ## Cards list
 
@@ -89,7 +89,7 @@ ATK 3000 DEF 3000<br/>
 You can destroy this card, and if you do, add 1 level 11 or lower "Magikular" monster from your deck to your hand.<br/>
 
 You can only active this effect of "Magikular ☆ Fredar" once per turn.<br/>
-=========================================================================<br/>
+===================================<br/>
 [Monster Effect]<br/>
 (This card is also always treated as DARK monster)<br/>
 ⓵ If this card is in your hand; You can send 1 spell/trap from your hand or your side of the field to GY and tribute monster in your hand and on your side of the field whose total levels equal or exceed to this card's level, then ritual summon this card.<br/>
