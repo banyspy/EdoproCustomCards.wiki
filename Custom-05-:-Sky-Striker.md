@@ -61,7 +61,7 @@ You can only Special Summon "Sky Striker Ace - Arashi" once per turn.<br/>
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655365014.png?raw=true">
 </p>
 
-Sky Striker Ace - Chikara**[655365014]**<br/>
+Sky Striker Ace - Chikara **[655365014]**<br/>
 Rank 4 Machine EARTH Xyz Monster<br/>
 ATK 1500 DEF 1500<br/>
 
