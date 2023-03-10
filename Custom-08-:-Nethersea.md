@@ -5,7 +5,7 @@ Archetype has high flexibility and versatile. Being able to use their effect and
 ## Cards list
 
 <p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100100.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360101.png?raw=true">
 </p>
 
 Nethersea Founder **[655360101]**<br/>
@@ -24,7 +24,7 @@ You can only activate ⓵ and ⓹ effect of "Nethersea Founder" once per turn.<b
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360102.png?raw=true">
 </p>
 
 Nethersea Predator **[655360102]**<br/>
@@ -43,7 +43,7 @@ You can only activate ⓵ and ⓹ effect of "Nethersea Predator" once per turn.<
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360103.png?raw=true">
 </p>
 
 Nethersea Spewer **[655360103]**<br/>
@@ -62,7 +62,7 @@ You can only activate ⓵ and ⓹ effect of "Nethersea Spewer" once per turn.<br
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360104.png?raw=true">
 </p>
 
 Nethersea Brandguider **[655360104]**<br/>
@@ -82,7 +82,7 @@ You can only activate ⓶ and ⓺ effect of "Nethersea Brandguider" once per tur
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360105.png?raw=true">
 </p>
 
 Nethersea Swarmcaller **[655360105]**<br/>
@@ -102,7 +102,7 @@ You can only activate ⓶ and ⓺ effect of "Nethersea Swarmcaller" once per tur
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360106.png?raw=true">
 </p>
 
 Nethersea Reefbreaker **[655360106]**<br/>
@@ -122,7 +122,7 @@ You can only activate ⓶ and ⓺ effect of "Nethersea Reefbreaker" once per tur
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360107.png?raw=true">
 </p>
 
 The Endspeaker **[655360107]**<br/>
@@ -142,7 +142,7 @@ You can only activate ⓶ and ⓷ effect of "The Endspeaker" once per turn.
 ***
 
 <p align="center">
-<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true">
+<img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360108.png?raw=true">
 </p>
 
 The Endspeaker, Will of We Many **[655360108]**<br/>
@@ -164,7 +164,7 @@ You can only activate ⓶ effect of "The Endspeaker, Will of We Many" once per t
 ***
 
 <p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100900.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360109.png?raw=true">
 </p>
 
 Nethersea Communication **[655360109]**<br/>
@@ -180,7 +180,7 @@ You can only activate 1 "Nethersea Communication" per turn.<br/>
 ***
 
 <p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101000.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360110.png?raw=true">
 </p>
 
 Nethersea Approaching **[655360110]**<br/>
@@ -196,7 +196,7 @@ You can only activate 1 "Nethersea Approaching" per turn.<br/>
 ***
 
 <p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101100.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360111.png?raw=true">
 </p>
 
 Nethersea Hivemind **[655360111]**<br/>
@@ -213,7 +213,7 @@ You can only use ⓶, ⓷ and ⓸ effect of "Nethersea Hivemind" once per turn.<
 ***
 
 <p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101200.png?raw=true">
+  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360112.png?raw=true">
 </p>
 
 Nethersea Evolution Discharge **[655360112]**<br/>
