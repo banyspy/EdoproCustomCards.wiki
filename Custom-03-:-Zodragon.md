@@ -1,5 +1,5 @@
 ## Overview
-Archetype originate by [Tongatapu](https://www.reddit.com/user/Tongatapu/) from [This post](https://www.reddit.com/r/customyugioh/comments/10uon1g/had_this_archetypeidea_for_a_while_what_are_your/). Zodragon is an archetype that has playstyle which main deck monster summon itself as handtrap by send Zodragon monster from extra deck to graveyard, which can trigger extra deck monster effect, Create an immediate threat to opponent since start of duel. Xyz monster can help with their utility while Spell/Trap card provide even more disruption/consistency.
+Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) from [**This post**](https://www.reddit.com/r/customyugioh/comments/10uon1g/had_this_archetypeidea_for_a_while_what_are_your/). Zodragon is an archetype that has playstyle which main deck monster summon itself as handtrap by send Zodragon monster from extra deck to graveyard, which can trigger extra deck monster effect, Create an immediate threat to opponent since start of duel. Xyz monster can help with their utility while Spell/Trap card provide even more disruption/consistency.
 
 ## Cards list
 
