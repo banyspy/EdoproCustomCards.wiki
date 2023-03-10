@@ -60,13 +60,13 @@ Ancient Deep Pleiso **[655361104]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
 ATK 1000 DEF 1500<br/>
 
-⓵ If this card is Normal or Flip summoned: You can apply following effects base on the number of set cards you control.
-1+: Double the Atk/Def of this card until the end phase of next turn
-2+: Add 1 "Ancient Deep" monster from your deck to your hand.
-3+: Set 1 "Ancient Deep" Spell/Trap from your deck to your field.
-4+: Your opponent cannot activate card or effect in response to this effect.
+⓵ If this card is Normal or Flip summoned: You can apply following effects base on the number of set cards you control.<br/>
+1+: Double the Atk/Def of this card until the end phase of next turn<br/>
+2+: Add 1 "Ancient Deep" monster from your deck to your hand.<br/>
+3+: Set 1 "Ancient Deep" Spell/Trap from your deck to your field.<br/>
+4+: Your opponent cannot activate card or effect in response to this effect.<br/>
 
-You can only summon WATER monster for the rest of duel you summon this card.
+You can only summon WATER monster for the rest of duel you summon this card.<br/>
 
 ***
 
