@@ -8,7 +8,7 @@ Archetype has high flexibility and versatile. Being able to use their effect and
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100100.png?raw=true">
 </p>
 
-Nethersea Founder **[400100100]**<br/>
+Nethersea Founder **[655360101]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
 ATK 1600 DEF 1500<br/>
 
@@ -27,7 +27,7 @@ You can only activate ⓵ and ⓹ effect of "Nethersea Founder" once per turn.<b
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100200.png?raw=true">
 </p>
 
-Nethersea Predator **[400100200]**<br/>
+Nethersea Predator **[655360102]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
 ATK 1900 DEF 900<br/>
 
@@ -46,7 +46,7 @@ You can only activate ⓵ and ⓹ effect of "Nethersea Predator" once per turn.<
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100300.png?raw=true">
 </p>
 
-Nethersea Spewer **[400100300]**<br/>
+Nethersea Spewer **[655360103]**<br/>
 Level 4 Aqua WATER Effect Monster<br/>
 ATK 1800 DEF 1000<br/>
 
@@ -65,7 +65,7 @@ You can only activate ⓵ and ⓹ effect of "Nethersea Spewer" once per turn.<br
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100400.png?raw=true">
 </p>
 
-Nethersea Brandguider **[400100400]**<br/>
+Nethersea Brandguider **[655360104]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
 ATK 2500 DEF 1500<br/>
 
@@ -85,7 +85,7 @@ You can only activate ⓶ and ⓺ effect of "Nethersea Brandguider" once per tur
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100500.png?raw=true">
 </p>
 
-Nethersea Swarmcaller **[400100500]**<br/>
+Nethersea Swarmcaller **[655360105]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
 ATK 800 DEF 3000<br/>
 
@@ -105,7 +105,7 @@ You can only activate ⓶ and ⓺ effect of "Nethersea Swarmcaller" once per tur
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100600.png?raw=true">
 </p>
 
-Nethersea Reefbreaker **[400100600]**<br/>
+Nethersea Reefbreaker **[655360106]**<br/>
 Level 6 Aqua WATER Effect Monster<br/>
 ATK 2500 DEF 1500<br/>
 
@@ -125,7 +125,7 @@ You can only activate ⓶ and ⓺ effect of "Nethersea Reefbreaker" once per tur
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100700.png?raw=true">
 </p>
 
-The Endspeaker **[400100700]**<br/>
+The Endspeaker **[655360107]**<br/>
 Level 1 Aqua WATER Effect **Tuner** Monster<br/>
 ATK 0 DEF 0<br/>
 
@@ -145,7 +145,7 @@ You can only activate ⓶ and ⓷ effect of "The Endspeaker" once per turn.
 <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100800.png?raw=true">
 </p>
 
-The Endspeaker, Will of We Many **[400100800]**<br/>
+The Endspeaker, Will of We Many **[655360108]**<br/>
 Level 12 Aqua WATER Effect Monster<br/>
 ATK 4000 DEF 4000<br/>
 
@@ -167,7 +167,7 @@ You can only activate ⓶ effect of "The Endspeaker, Will of We Many" once per t
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400100900.png?raw=true">
 </p>
 
-Nethersea Communication **[400100900]**<br/>
+Nethersea Communication **[655360109]**<br/>
 Quick-play Spell<br/>
 
 *(This card's name is also always treated as "Umi".)*<br/>
@@ -183,7 +183,7 @@ You can only activate 1 "Nethersea Communication" per turn.<br/>
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101000.png?raw=true">
 </p>
 
-Nethersea Approaching **[400101000]**<br/>
+Nethersea Approaching **[655360110]**<br/>
 Quick-play Spell<br/>
 
 *(This card's name is also always treated as "Umi".)*<br/>
@@ -199,7 +199,7 @@ You can only activate 1 "Nethersea Approaching" per turn.<br/>
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101100.png?raw=true">
 </p>
 
-Nethersea Hivemind **[400101100]**<br/>
+Nethersea Hivemind **[655360111]**<br/>
 Continuous Trap<br/>
 
 *(This card's name is also always treated as "Umi".)*<br/>
@@ -216,7 +216,7 @@ You can only use ⓶, ⓷ and ⓸ effect of "Nethersea Hivemind" once per turn.<
   <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/400101200.png?raw=true">
 </p>
 
-Nethersea Evolution Discharge **[400101200]**<br/>
+Nethersea Evolution Discharge **[655360112]**<br/>
 Counter Trap<br/>
 
 *(This card's name is also always treated as "Umi".)*<br/>
