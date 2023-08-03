@@ -14,6 +14,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
                 Name & Card ID
             </td>
             <td align="center">
+                Card Role
+            </td>
+            <td align="center">
                 Short Effect Summary
             </td>
             <td align="center">
@@ -26,6 +29,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 ===============
+            </td>
+            <td align="center">
+                =========
             </td>
             <td align="center">
                 =====================================
@@ -42,6 +48,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
                 Magikular - Ush<br><b>[ID: 655360001]</b>
             </td>
             <td valign="center" align="center">
+                <p>
+
+**`🟡 Starter`**<br>**`🟠 Extender`**
+</p>
+            </td>
+            <td valign="center" align="center">
                 Search on summon<br> Revive S/T from GY<br>Equip self to other from GY<br>Equipped monster cant be destroyed by battle
             </td>
             <td valign="center" align="center">
@@ -54,6 +66,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Magikular - Una<br><b>[ID: 655360002]</b>
+            </td>
+            <td valign="center" align="center">
+                <b>
+
+**`🟠 Extender`**<br>**`🟢 Recovery`**
+</b>
             </td>
             <td align="center">
                 Recover<br> Summon S/T from deck upon sent to GY<br>Equip self to other from GY<br>Equipped monster cant be destroyed by effect
@@ -69,6 +87,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular - Black gaiden<br><b>[ID: 655360003]</b>
             </td>
+            <td valign="center" align="center">
+                <b>
+
+**`🟠 Extender`**<br>**`🔴 Defense Breaker`**<br>**`🟣 End Board`**
+</b>
+            </td>
             <td align="center">
                 Special Summon Self<br>Shuffle opponent monster<br>Equip self to other from GY<br>Quick shuffle when equip
             </td>
@@ -82,6 +106,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Magikular - White gaiden<br><b>[ID: 655360004]</b>
+            </td>
+            <td valign="center" align="center">
+                <b>
+
+**`🟠 Extender`**<br>**`🔴 Defense Breaker`**<br>**`🟣 End Board`**
+</b>
             </td>
             <td align="center">
                 Special Summon Self<br>Shuffle opponent Spell/Trap<br>Equip self to other from GY<br>Quick shuffle when equip
@@ -97,6 +127,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular ☆ Fredar<br><b>[ID: 655360005]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟡 Consistency(Search)`**<br>**`🔴 Defense Breaker`**<br>**`🟢 Recovery`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
+</p>
+            </td>
             <td align="center">
                 Pendulum effect search<br>Ritual Summon self<br>Recover upon summon<br>Quick Bounce<br>Equip self to other from GY or Extra<br>Grant stat boost effect when equip
             </td>
@@ -111,6 +147,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular ☆ Levada<br><b>[ID: 655360006]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🔵 Resource Loop`**<br>**`🟣 End Board`**
+</p>
+            </td>
             <td align="center">
                 Can be summoned off Magikular Fusion<br>Recycle<br>Target protection<br>Search upon destroyed<br>Equip self to other from GY<br>Equipped monster can attack all monster
             </td>
@@ -124,6 +166,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Magikular ☆ Marisa<br><b>[ID: 655360007]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟣 End Board`**<br>**`🟢 Recovery`**<br>**`⚫ Game Ender`**
+</p>
             </td>
             <td align="center">
                 End board piece<br>Spell/Trap negate<br>Big stat<br>Equip self to other from GY<br>Can summon self from be equip
