@@ -2,19 +2,37 @@
 Contingency Contract is a special card that will allow you to adjust your current duel to be way harder than it normally is, by adjust several condition that will take effect for the rest of duel. The harsher the condition, the more **Risk** count it give. Your goal is to push **Risk** count as high as possible, or just play for fun.<br> It is largely inspire by **[Contingency Contract](https://arknights.fandom.com/wiki/Contingency_Contract)** gamemode from **[Arknight](https://www.arknights.global/)** game, even copy its name.
 
 # How to use
-Simply include the card in your deck and start duel.<br>
 
-At the beginning of duel, card will dissappear and prompt you to choose option and then proceed to duel. <br>
+<p align="center">
+  <img width="200px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/ContingencyContractInDeck.PNG?raw=true">
+</p>
+
+<br>Simply include the card in your deck and start duel.<br><br>
+
+<p align="center">
+  <img width="40%" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/ContingencyContractMainOption.PNG?raw=true">
+</p>
+
+<br>At the beginning of duel, card will dissappear and prompt you to choose option and then proceed to duel. <br>
 If you choose **Introduce Contingeny Contract** then prompt will show you short introduction to Contingeny Contract.<br>
 If you choose **Preset** then the operation will finish with preselect option (#1 is **No Risk**, #2 is **Max Risk**, We will learn about what risk is later)<br>
-If you choose **Choose by yourself** then you will prompt to the next page that will show you numerous option to choose.<br>
+If you choose **Choose by yourself** then you will prompt to the next page that will show you numerous option to choose.<br><br>
 
-These are option that you can choose to change how the current duel change.<br>
+<p align="center">
+  <img width="40%" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/ContingencyContractRiskSelection.PNG?raw=true">
+</p>
+
+<br>These are option that you can choose to change how the current duel change.<br>
 Aside from those effect option, there are:<br>
 **Full Explanation** (Self Explanatory)<br>
 **Total Risk Amount** Show total risk amount of all previous option you chose combined.<br>
 **Skip the rest** Choose the same option for current option and every other remaining option, either no risk at all or option with highest risk count<br>
-**Back to Previous Risk** Undo the last option you chose and go back to make new decision.<br>
+**Back to Previous Risk** Undo the last option you chose and go back to make new decision.<br><br>
+
+<p align="center" valign="center">
+  <img width="15%" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/ContingencyContractInGameRiskPlayer.PNG?raw=true">
+  <img width="15%" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/ContingencyContractInGameRiskOpponent.PNG?raw=true">
+</p>
 
 You can also tap/move your mouse at the player's name to show the Risk that you chosen<br>
 
