@@ -170,7 +170,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟣 End Board`**<br>**`🟢 Recovery`**<br>**`⚫ Game Ender`**
+**`🟣 End Board`**<br>**`🟢 Recovery`**
 </p>
             </td>
             <td align="center">
