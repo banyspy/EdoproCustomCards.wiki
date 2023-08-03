@@ -72,7 +72,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             <td valign="center" width="185px">
                 Rejuvenation I
             </td>
-            <td valign="center">
+            <td valign="center" width="90px">
                 ⚫⚪⚪
             </td>
             <td valign="center">
@@ -83,7 +83,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             <td valign="center" width="185px">
                 Rejuvenation II
             </td>
-            <td valign="center">
+            <td valign="center" width="90px">
                 🟤🟤⚪
             </td>
             <td valign="center">
@@ -94,7 +94,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             <td valign="center" width="185px">
                 Rejuvenation III
             </td>
-            <td valign="center">
+            <td valign="center" width="90px">
                 🔴🔴🔴
             </td>
             <td valign="center">
