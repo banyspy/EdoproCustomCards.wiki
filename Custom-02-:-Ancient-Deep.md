@@ -14,6 +14,9 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
                 Name & Card ID
             </td>
             <td align="center">
+                Card Role
+            </td>
+            <td align="center">
                 Short Effect Summary
             </td>
             <td align="center">
@@ -26,6 +29,9 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             </td>
             <td align="center">
                 ===============
+            </td>
+            <td align="center">
+                =====================
             </td>
             <td align="center">
                 =====================================
@@ -42,6 +48,12 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
                 Ancient Deep Megalo<br><b>[ID: 655360021]</b>
             </td>
             <td valign="center" align="center">
+                <p>
+
+**`⚫ Game Ender`**
+</p>
+            </td>
+            <td valign="center" align="center">
                 Can summon while you have 3 set cards<br>Boost ATK per set card<br>Can attack all monster
             </td>
             <td valign="center" align="center">
@@ -54,6 +66,12 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             </td>
             <td valign="center" align="center">
                 Ancient Deep Shoni<br><b>[ID: 655360022]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟣 End Board`**
+</p>
             </td>
             <td valign="center" align="center">
                 Can summon while you have 4 set cards<br>Protect Set card<br>Omni negate
@@ -70,6 +88,12 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
                 Ancient Deep Tylo<br><b>[ID: 655360023]</b>
             </td>
             <td valign="center" align="center">
+                <p>
+
+**`🔴 Defense Breaker`**<br>**`🟣 End Board`**
+</p>
+            </td>
+            <td valign="center" align="center">
                 Can summon while you have 3 set cards<br>Untargetable<br>Free target destruction
             </td>
             <td valign="center" align="center">
@@ -84,7 +108,13 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
                 Ancient Deep Pleiso<br><b>[ID: 655360024]</b>
             </td>
             <td valign="center" align="center">
-                On summon boost self stat and search cards from Deck
+                <p>
+
+**`🟡 Starter`**
+</p>
+            </td>
+            <td valign="center" align="center">
+                On summon boost self stat and search cards from Deck<br>WATER lock for entire duel
             </td>
             <td valign="center" align="center">
                 <b>3x</b>
@@ -96,6 +126,12 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             </td>
             <td valign="center" align="center">
                 Ancient Deep Fishing<br><b>[ID: 655360025]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟡 Searcher`**
+</p>
             </td>
             <td valign="center" align="center">
                 Search Spell<br>Summon or add from Deck when destroyed
@@ -110,6 +146,12 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             </td>
             <td valign="center" align="center">
                 Ancient Deep Tsunami<br><b>[ID: 655360026]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟣 End Board`**
+</p>
             </td>
             <td valign="center" align="center">
                 Disruption by Set to your field<br>Summon or add from Deck when destroyed
