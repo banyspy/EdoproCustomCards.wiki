@@ -8,7 +8,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 <table>
         <tr>
             <td valign="center" align="center">
-                Image
+                Card Image
             </td>
             <td align="center">
                 Name
@@ -17,7 +17,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
                 Card ID
             </td>
             <td align="center">
-                Summary
+                Card Effect Summary
             </td>
             <td align="center">
                 Recommended Ratio
