@@ -70,7 +70,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 <summary>
 
 ### Rejuvenation</summary>
-<table>
+<table style="overflow-x: scroll">
         <tr>
             <td valign="center">
                 Rejuvenation I
