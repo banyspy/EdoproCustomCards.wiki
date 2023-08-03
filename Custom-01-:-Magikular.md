@@ -8,6 +8,22 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 <table>
         <tr>
             <td valign="center" align="center">
+                Image
+            </td>
+            <td align="center">
+                Name
+            </td>
+            <td align="center">
+                Card ID
+            </td>
+            <td align="center">
+                Summary
+            </td>
+            <td align="center">
+                Recommended Ratio
+            </td><td></td><td></td><td></td><td></td><td></td>
+        <tr>
+            <td valign="center" align="center">
                 <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
             </td>
             <td align="center">
@@ -18,7 +34,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Search on summon.<br> Revive S/T from GY.
-            </td>
+            </td><td colspan="6"></td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -32,7 +48,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Recover.<br> Summon S/T from deck upon sent to GY.
-            </td>
+            </td><td colspan="6"></td>
         </tr>
         <tr>
             <td valign="center" align="center">
