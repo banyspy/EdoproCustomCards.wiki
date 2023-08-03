@@ -8,7 +8,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 <table>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
+                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
             </td>
             <td align="center">
                 Magikular - Ush
@@ -22,7 +22,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360002.png?raw=true">
+                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360002.png?raw=true">
             </td>
             <td align="center">
                 Magikular - Una
@@ -36,7 +36,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360003.png?raw=true">
+                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360003.png?raw=true">
             </td>
             <td align="center">
                 Magikular - Black gaiden
@@ -50,7 +50,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360004.png?raw=true">
+                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360004.png?raw=true">
             </td>
             <td align="center">
                 Magikular - White gaiden
@@ -64,7 +64,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360005.png?raw=true">
+                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360005.png?raw=true">
             </td>
             <td align="center">
                 Magikular ☆ Fredar
