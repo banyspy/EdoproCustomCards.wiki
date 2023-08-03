@@ -70,7 +70,6 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 <summary>
 
 ### Rejuvenation</summary>
-<div style="overflow-x: scroll">
 <table>
         <tr>
             <td valign="center">
@@ -106,13 +105,12 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
 </table>
-</div>
 </details>
 
 ### Extra Draw
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Extra Draw I
             </td>
             <td valign="center">
@@ -123,7 +121,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Extra Draw II
             </td>
             <td valign="center">
@@ -134,7 +132,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Extra Draw III
             </td>
             <td valign="center">
@@ -149,7 +147,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Strengthen
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Strengthen I
             </td>
             <td valign="center">
@@ -160,7 +158,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Strengthen II
             </td>
             <td valign="center">
@@ -171,7 +169,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Strengthen III
             </td>
             <td valign="center">
@@ -186,7 +184,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Weaken
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Weaken I
             </td>
             <td valign="center">
@@ -197,7 +195,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Weaken II
             </td>
             <td valign="center">
@@ -208,7 +206,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Weaken III
             </td>
             <td valign="center">
@@ -223,7 +221,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Targeting Detection
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Targeting Detection
             </td>
             <td valign="center">
@@ -238,7 +236,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Struggle
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Struggle
             </td>
             <td valign="center">
@@ -253,7 +251,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Tactical Defense
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Tactical Defense
             </td>
             <td valign="center">
@@ -268,7 +266,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Unyielding Command
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Unyielding Command
             </td>
             <td valign="center">
@@ -283,24 +281,24 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Extra life
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Extra life I
             </td>
             <td valign="center">
                 🟤🟤⚪
             </td>
-            <td valign="center" width="250px">
+            <td valign="center">
                 1 Extra Lifes
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Extra life II
             </td>
             <td valign="center">
                 🔴🔴🔴
             </td>
-            <td valign="center" width="250px">
+            <td valign="center">
                 2 Extra Lifes
             </td>
         </tr>
@@ -318,7 +316,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Harsh Terrain
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Harsh Terrain I-A
             </td>
             <td valign="center">
@@ -329,7 +327,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Harsh Terrain I-B
             </td>
             <td valign="center">
@@ -340,7 +338,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Harsh Terrain II
             </td>
             <td valign="center">
@@ -355,7 +353,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Uncontrollable Fury
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Uncontrollable Fury
             </td>
             <td valign="center">
@@ -370,7 +368,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 ### Glorious Headstart
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Glorious Headstart
             </td>
             <td valign="center">
