@@ -50,7 +50,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Starter`**<br>**`🟠 Extender`**
+**`⭐ Starter`**<br>**`🟠 Extender`**
 </p>
             </td>
             <td valign="center" align="center">
@@ -130,7 +130,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Searcher`**<br>**`🔴 Defense Breaker`**<br>**`🟢 Recovery`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
+**`⭐ Searcher`**<br>**`🔴 Defense Breaker`**<br>**`🟢 Recovery`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
 </p>
             </td>
             <td align="center">
@@ -230,7 +230,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Searcher`**<br>**`🟡 Reset Hand`**
+**`⭐ Searcher`**<br>**`🟡 Reset Hand`**
 </p>
             </td>
             <td align="center">
@@ -290,7 +290,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Starter(Going 2nd)`**<br>**`🟢 Recovery`**
+**`⭐ Starter(Going 2nd)`**<br>**`🟢 Recovery`**
 </p>
             </td>
             <td align="center">
@@ -330,7 +330,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟣 End Board`**<br>**`🔴 Defense Breaker`**<br>**`🔴 Turn 0 Viable`**
+**`🟣 End Board`**<br>**`🔴 Defense Breaker`**<br>**`⚡ Turn 0 Viable`**
 </p>
             </td>
             <td align="center">
