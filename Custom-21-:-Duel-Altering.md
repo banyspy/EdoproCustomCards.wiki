@@ -12,7 +12,7 @@ Normal Spell<br/>
 
 Remove this card from the Duel immediately, then draw 1 card if this card was in your hand. You choose how much LP, Draw count or any inherent buff to your opponent or their monster, and debuff to you or your monster, which will applied for the rest of duel. The tags will be calculated to the risk amount.<br/>
 
-More information: *This page will be made later*
+More information: **[here](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-E01:-Contingency-Contract)**
 
 ***
 
