@@ -76,7 +76,13 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Rejuvenation I
             </td>
             <td valign="center">
-                ⚫⚪⚪
+                ⚫
+            </td>
+            <td valign="center">
+                ⚪
+            </td>
+            <td valign="center">
+                ⚪
             </td>
             <td valign="center">
                 Opponent gain 1000 LP per End Phase
@@ -87,7 +93,13 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Rejuvenation II
             </td>
             <td valign="center">
-                🟤🟤⚪
+                🟤
+            </td>
+            <td valign="center">
+                🟤
+            </td>
+            <td valign="center">
+                ⚪
             </td>
             <td valign="center">
                 Opponent gain 2000 LP per End Phase
@@ -97,8 +109,14 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             <td valign="center">
                 Rejuvenation III
             </td>
-            <td valign="center">
-                🔴🔴🔴
+            <td valign="center" width="20px">
+                🔴
+            </td>
+            <td valign="center" width="20px"  >
+                🔴
+            </td>
+            <td valign="center" width="20px" >
+                🔴
             </td>
             <td valign="center">
                 Opponent gain 4000 LP per End Phase
