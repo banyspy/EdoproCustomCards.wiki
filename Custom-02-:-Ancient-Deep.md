@@ -110,7 +110,7 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Starter`**
+**`⭐ Starter`**
 </p>
             </td>
             <td valign="center" align="center">
@@ -130,7 +130,7 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Searcher`**
+**`⭐ Searcher`**
 </p>
             </td>
             <td valign="center" align="center">
