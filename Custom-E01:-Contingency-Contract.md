@@ -70,7 +70,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 <summary>
 
 ### Rejuvenation</summary>
-<table style="overflow-x: scroll">
+<div style="overflow-x: scroll">
+<table>
         <tr>
             <td valign="center">
                 Rejuvenation I
@@ -105,6 +106,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
             </td>
         </tr>
 </table>
+</div>
 </details>
 
 ### Extra Draw
@@ -369,7 +371,7 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 <table>
         <tr>
             <td valign="center" width="185px">
-                Uncontrollable Fury
+                Glorious Headstart
             </td>
             <td valign="center">
                 🔴🔴🔴
