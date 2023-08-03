@@ -42,7 +42,7 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
                 Zodragon Pisces<br><b>[ID: 655360041]</b>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Search on summon
+                Quick dump Extra to summon self<br>Search on summon<br>Archetypal lock
             </td>
             <td valign="center" align="center">
                 <b>3x</b>
@@ -56,7 +56,7 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
                 Zodragon Libra<br><b>[ID: 655360042]</b>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Recover on summon
+                Quick dump Extra to summon self<br>Recover on summon<br>Archetypal lock
             </td>
             <td valign="center" align="center">
                 <b>3x</b>
@@ -70,7 +70,7 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
                 Zodragon Leo<br><b>[ID: 655360043]</b>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Burn on summon
+                Quick dump Extra to summon self<br>Burn on summon<br>Archetypal lock
             </td>
             <td valign="center" align="center">
                 <b>2-3x</b>
@@ -84,7 +84,7 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
                 Zodragon Taurus<br><b>[ID: 655360044]</b>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Pierce attack
+                Quick dump Extra to summon self<br>Pierce attack<br>Archetypal lock
             </td>
             <td valign="center" align="center">
                 <b>2-3x</b>
@@ -199,7 +199,7 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
                Target GY banish<br>Banish other card from GY to add self back to hand<br>Can activate from hand
             </td>
             <td valign="center" align="center">
-                <b>1-3x</b>
+                <b>2-3x</b>
             </td>
         </tr>
         <tr>
@@ -213,7 +213,7 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
                Destruction protection for turn<br>Banish other card from GY to add self back to hand<br>Can activate from hand
             </td>
             <td valign="center" align="center">
-                <b>1-3x</b>
+                <b>1-2x</b>
             </td>
         </tr>
 </table>
