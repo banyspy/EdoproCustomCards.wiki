@@ -21,24 +21,27 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Recommended Ratio
-            </td><td></td><td></td><td></td><td></td><td></td>
+            </td>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
             </td>
-            <td align="center">
+            <td valign="center" align="center">
                 Magikular - Ush
             </td>
-            <td align="center">
+            <td valign="center" align="center">
                 655360001
             </td>
-            <td align="center">
+            <td valign="center" align="center">
                 Search on summon.<br> Revive S/T from GY.
-            </td><td colspan="6"></td>
+            </td>
+            <td valign="center" align="center">
+                <b>3x</b>
+            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360002.png?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360002.png?raw=true">
             </td>
             <td align="center">
                 Magikular - Una
@@ -48,11 +51,14 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Recover.<br> Summon S/T from deck upon sent to GY.
-            </td><td colspan="6"></td>
+            </td>
+            <td valign="center" align="center">
+                <b>2-3x</b>
+            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360003.png?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360003.png?raw=true">
             </td>
             <td align="center">
                 Magikular - Black gaiden
@@ -63,10 +69,13 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Special Summon Self<br>Shuffle opponent monster.
             </td>
+            <td valign="center" align="center">
+                <b>2-3x</b>
+            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360004.png?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360004.png?raw=true">
             </td>
             <td align="center">
                 Magikular - White gaiden
@@ -77,10 +86,13 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Special Summon Self<br>Shuffle opponent Spell/Trap.
             </td>
+            <td valign="center" align="center">
+                <b>1-2x</b>
+            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="100px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360005.png?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360005.png?raw=true">
             </td>
             <td align="center">
                 Magikular ☆ Fredar
@@ -90,6 +102,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Pendulum effect search<br>Ritual Summon self<br>Recover upon summon<br>Quick Bounce.
+            </td>
+            <td valign="center" align="center">
+                <b>3x</b>
             </td>
         </tr>
 </table>
