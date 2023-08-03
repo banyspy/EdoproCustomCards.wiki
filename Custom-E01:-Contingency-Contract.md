@@ -66,42 +66,46 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
 </table>
 </details>
 
-### Rejuvenation
+<details open>
+<summary>
+
+### Rejuvenation</summary>
 <table>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Rejuvenation I
             </td>
-            <td valign="center" width="100px">
+            <td valign="center">
                 ⚫⚪⚪
             </td>
-            <td valign="center" width="500px">
+            <td valign="center">
                 Opponent gain 1000 LP per End Phase
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Rejuvenation II
             </td>
-            <td valign="center" width="100px">
+            <td valign="center">
                 🟤🟤⚪
             </td>
-            <td valign="center" width="500px">
+            <td valign="center">
                 Opponent gain 2000 LP per End Phase
             </td>
         </tr>
         <tr>
-            <td valign="center" width="185px">
+            <td valign="center">
                 Rejuvenation III
             </td>
-            <td valign="center" width="100px">
+            <td valign="center">
                 🔴🔴🔴
             </td>
-            <td valign="center" width="500px">
+            <td valign="center">
                 Opponent gain 4000 LP per End Phase
             </td>
         </tr>
 </table>
+</details>
 
 ### Extra Draw
 <table>
