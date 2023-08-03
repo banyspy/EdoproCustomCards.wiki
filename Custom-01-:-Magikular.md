@@ -31,7 +31,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
                 ===============
             </td>
             <td align="center">
-                ===================
+                =============
             </td>
             <td align="center">
                 =====================================
@@ -130,7 +130,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟡 Consistency(Search)`**<br>**`🔴 Defense Breaker`**<br>**`🟢 Recovery`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
+**`🟡 Searcher`**<br>**`🔴 Defense Breaker`**<br>**`🟢 Recovery`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
 </p>
             </td>
             <td align="center">
@@ -187,6 +187,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular ☆ Basker<br><b>[ID: 655360008]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟠 Extender`**<br>**`🟢 Recovery`**
+</p>
+            </td>
             <td align="center">
                 1 card Xyz Summon<br>Mill card from deck<br>Revive<br>Equip self to other from GY<br>Equip another monster from Deck or Extra
             </td>
@@ -200,6 +206,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Magikular ☆ Lavika<br><b>[ID: 655360009]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟠 Extender`**<br>**`⚫ Game Ender`**
+</p>
             </td>
             <td align="center">
                 Minor stat boost<br>Special Summon 2 Spell/Trap<br>Move self to uncloak zone<br>Equip self to other from GY<br>Equipped monster gain ATK
@@ -215,6 +227,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular - Ascending<br><b>[ID: 655360010]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟡 Searcher`**<br>**`🟡 Reset Hand`**
+</p>
+            </td>
             <td align="center">
                 Search Spell<br>Fix hand upon banished
             </td>
@@ -228,6 +246,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Magikular - Forwarding<br><b>[ID: 655360011]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟡 Draw Power`**<br>**`⚪ Dodge Interaction`**<br>**`🟢 Recovery`**
+</p>
             </td>
             <td align="center">
                 Send 1 Draw 2 Quick-play Spell<br>Send 1 Spell/Trap to recover itself
@@ -243,6 +267,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular - Comeback<br><b>[ID: 655360012]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟢 Recovery`**<br>**`⚪ Protection`**
+</p>
+            </td>
             <td align="center">
                 Revive Quick-play Spell<br>1 time destruction prevention from GY
             </td>
@@ -256,6 +286,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Magikular - Fusion<br><b>[ID: 655360013]</b>
+            </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟡 Starter(Going 2nd)`**<br>**`🟢 Recovery`**
+</p>
             </td>
             <td align="center">
                 Fusion using hand, field and/or GY<br>Able to use material from Deck when going 2nd<br>banish other Spell/Trap from GY to recover self
@@ -271,6 +307,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular - Skill stealer<br><b>[ID: 655360014]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟣 End Board`**
+</p>
+            </td>
             <td align="center">
                 Target negate monster<br>Reduce target stat to 0<br>Prevent target from using as material<br>When destroyed by opponent, set self
             </td>
@@ -285,11 +327,17 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Magikular - Artifact item<br><b>[ID: 655360015]</b>
             </td>
+            <td valign="center" align="center">
+                <p>
+
+**`🟣 End Board`**<br>**`🔴 Defense Breaker`**<br>**`🔴 Turn 0 Viable`**
+</p>
+            </td>
             <td align="center">
                 Shuffle Targeted Spell/Trap to Deck<br>Can set self or summon monster when destroyed
             </td>
             <td valign="center" align="center">
-                <b>1-2x</b>
+                <b>1-3x</b>
             </td>
         </tr>
 </table>
