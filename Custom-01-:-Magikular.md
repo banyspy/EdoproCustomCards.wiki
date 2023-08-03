@@ -1,105 +1,83 @@
 ## Overview
 Magikular is an archetype that made behind the idea of summon spell/trap and utilize them to help in battle. While monster can also become equip spell to strengthen the target and can be used as resource for effects, creating a dynamic gameplay. Archetype also consist of DARK and LIGHT attribute, with Tuner monster, allow deck to utilize chaos-related staple and other extra deck access with help the deck broaden its play line and deck building too.
 
-## Cards list
+<details open>
+<summary>
 
-<p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360001.png?raw=true">
-</p>
-
-Magikular - Ush **[655360001]**<br/>
-Level 4 Spellcaster DARK Effect **Tuner** Monster<br/>
-ATK 1500 DEF 1500<br/>
-
-⓵ If this card is summoned or flipped faceup: You can add 1 "Magikular" card except "Magikular - Ush" from your deck to your hand.<br/>
-⓶ You can target 1 spell/trap in your GY; send 1 spell/trap from your hand or side of the field to GY, and if you do, special summon it to your side of the field as normal monster (spellcaster/dark/level 4/1500/1500), and if you do, it is also treated as "Magikular" monster.<br/>
-⓷ You can target 1 "Magikular" monster you control; equip this card from your GY to that target.<br/>
-⓸ Monster that equipped by this card cannot be destroyed by card effect.<br/>
-
-You can only active ⓵, ⓶ and ⓷ effect of "Magikular - Ush" once per turn.<br/>
-
-
-***
-
-<p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360002.png?raw=true">
-</p>
-
-Magikular - Una **[655360002]**<br/>
-Level 4 Spellcaster DARK Effect **Tuner** Monster<br/>
-ATK 1500 DEF 1500<br/>
-
-⓵ If this card is sent to GY: You can send 1 spell/trap from your hand or side of the field to GY, and if you do, special summon 1 spell/trap from your deck to your side of the field as normal monster (spellcaster/light/level 4/1500/1500), and if you do, it is also treated as "Magikular" monster.<br/>
-⓶ You can target 1 "Magikular" card except "Magikular - Una" in your GY; add it to your hand.<br/>
-⓷ You can target 1 "Magikular" monster you control; equip this card from your GY to that target.<br/>
-⓸ Monster that equipped by this card cannot be targetted by your opponent's card effect.<br/>
-
-You can only active ⓵, ⓶ and ⓷ effect of "Magikular - Una" once per turn.<br/>
-
-
-***
-
-<p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360003.png?raw=true">
-</p>
-
-Magikular - Black gaiden **[655360003]**<br/>
-Level 4 Spellcaster DARK Effect Monster<br/>
-ATK 1500 DEF 1500<br/>
-
-Cannot be normal summoned/set. Must be special summon from your hand by banishing 2 spell/trap and/or "Magikular" card(s) from your GY. You can only special summon "Magikular - Black gaiden" once per turn this way.<br/>
-
-⓵ During your Main phase: You can shuffle 1 monster your opponent control to the deck.<br/>
-⓶ If this card is sent from the monster zone to GY; you can add 1 LIGHT "Magikular" monster from your deck to your hand.<br/>
-⓷ You can target 1 "Magikular" monster you control; equip this card from your GY to that target.<br/>
-⓸ During your opponent's turn(Quick Effect): you can send this card that is equip to monster to GY; shuffle 1 monster your opponent control to the deck.<br/>
-
-You can only active ⓵, ⓶, ⓷ and ⓸ effect of "Magikular - Black gaiden" once per turn.<br/>
-
-***
-
-<p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360004.png?raw=true">
-</p>
-
-Magikular - White gaiden **[655360004]**<br/>
-Level 4 Spellcaster LIGHT Effect Monster<br/>
-ATK 1500 DEF 1500<br/>
-
-Cannot be normal summoned/set. Must be special summon from your hand by have 4 or more face-up spell/trap and/or "Magikular" cards with different names on your side of the field. You can only special summon "Magikular - White gaiden" once per turn this way.<br/>
-
-⓵ During your Main phase: You can shuffle 1 spell/trap your opponent control to the deck.<br/>
-⓶ If this card is sent from the monster zone to GY; you can add 1 "Magikular" DARK monster from your deck to your hand.<br/>
-⓷ You can target 1 "Magikular" monster you control; equip this card from your GY to that target.<br/>
-⓸ During your opponent's turn(Quick Effect): you can send this card that is equipped to monster to GY; shuffle 1 spell/trap your opponent control to the deck.<br/>
-
-You can only active ⓵, ⓶, ⓷ and ⓸ effect of "Magikular - White gaiden" once per turn.<br/>
-
-***
-
-<p align="center">
-  <img width="30%" height="30%" src="https://github.com/banyspy/EdoproCustomCards/blob/assets/655360005.png?raw=true">
-</p>
-
-Magikular ☆ Fredar **[655360005]**<br/>
-Level 12 Spellcaster LIGHT Ritual Pendulum Effect Monster<br/>
-ATK 3000 DEF 3000<br/>
-
-[Pendulum Effect]<br/>
-You can destroy this card, and if you do, add 1 level 11 or lower "Magikular" monster from your deck to your hand.<br/>
-
-You can only active this effect of "Magikular ☆ Fredar" once per turn.<br/>
-===================================<br/>
-[Monster Effect]<br/>
-(This card is also always treated as DARK monster)<br/>
-⓵ If this card is in your hand or face-up in Extra deck; You can send 1 spell/trap from your hand or your side of the field to GY and tribute monster in your hand and on your side of the field whose total levels equal or exceed to this card's level, then ritual summon this card.<br/>
-⓶ If this card is ritual summoned, You can target 1 monster in your GY that cannot be normal summon/set; add it to your hand.<br/>
-⓷ (Quick Effect): You can return this card from your monster zone and 1 card your opponent control to owner's hand.<br/>
-⓸ You can target 1 "Magikular" monster you control; equip this card from your GY or face-up in Extra deck to that target.<br/>
-⓹ Monster that is equipped with this card gains this effect:<br/>
-● Once per turn, You can make this gain ATK equal to all your other monster's ATK, and if you do, reduce all your other monster's ATK to 0.<br/>
-
-You can only active ⓵, ⓶, ⓷ and ⓸ effect of "Magikular ☆ Fredar" once per turn<br/>
+## Cards </summary>
+<table>
+        <tr>
+            <td valign="center" align="center">
+                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
+            </td>
+            <td align="center">
+                Magikular - Ush
+            </td>
+            <td align="center">
+                655360001
+            </td>
+            <td align="center">
+                Search on summon.<br> Revive S/T from GY.
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360002.png?raw=true">
+            </td>
+            <td align="center">
+                Magikular - Una
+            </td>
+            <td align="center">
+                655360002
+            </td>
+            <td align="center">
+                Recover.<br> Summon S/T from deck upon sent to GY.
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360003.png?raw=true">
+            </td>
+            <td align="center">
+                Magikular - Black gaiden
+            </td>
+            <td align="center">
+                655360003
+            </td>
+            <td align="center">
+                Special Summon Self<br>Shuffle opponent monster.
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360004.png?raw=true">
+            </td>
+            <td align="center">
+                Magikular - White gaiden
+            </td>
+            <td align="center">
+                655360004
+            </td>
+            <td align="center">
+                Special Summon Self<br>Shuffle opponent Spell/Trap.
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <img width="100px" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360005.png?raw=true">
+            </td>
+            <td align="center">
+                Magikular ☆ Fredar
+            </td>
+            <td align="center">
+                655360005
+            </td>
+            <td align="center">
+                Pendulum effect search<br>Ritual Summon self<br>Recover upon summon<br>Quick Bounce.
+            </td>
+        </tr>
+</table>
+</details>
 
 ***
 
