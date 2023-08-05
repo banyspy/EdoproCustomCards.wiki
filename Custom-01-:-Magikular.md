@@ -19,9 +19,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Short Effect Summary
             </td>
-            <td align="center">
-                Recommended<br>Ratio
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -35,9 +32,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 =====================================
-            </td>
-            <td align="center">
-                =========
             </td>
         </tr>
         <tr>
@@ -56,9 +50,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 Search on summon<br> Revive S/T from GY<br>Equip self to other from GY<br>Equipped monster cant be destroyed by battle
             </td>
-            <td valign="center" align="center">
-                <b>3x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -75,9 +66,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Recover<br> Summon S/T from deck upon sent to GY<br>Equip self to other from GY<br>Equipped monster cant be destroyed by effect
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
             </td>
         </tr>
         <tr>
@@ -96,9 +84,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Special Summon Self<br>Shuffle opponent monster<br>Equip self to other from GY<br>Quick shuffle when equip
             </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -115,9 +100,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Special Summon Self<br>Shuffle opponent Spell/Trap<br>Equip self to other from GY<br>Quick shuffle when equip
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
             </td>
         </tr>
         <tr>
@@ -136,9 +118,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Pendulum effect search<br>Ritual Summon self<br>Recover upon summon<br>Quick Bounce<br>Equip self to other from GY or Extra<br>Grant stat boost effect when equip
             </td>
-            <td valign="center" align="center">
-                <b>3x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -155,9 +134,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Can be summoned off Magikular Fusion<br>Recycle<br>Target protection<br>Search upon destroyed<br>Equip self to other from GY<br>Equipped monster can attack all monster
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
             </td>
         </tr>
         <tr>
@@ -176,9 +152,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 End board piece<br>Spell/Trap negate<br>Big stat<br>Equip self to other from GY<br>Can summon self from be equip
             </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -195,9 +168,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 1 card Xyz Summon<br>Mill card from deck<br>Revive<br>Equip self to other from GY<br>Equip another monster from Deck or Extra
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
             </td>
         </tr>
         <tr>
@@ -216,9 +186,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Minor stat boost<br>Special Summon 2 Spell/Trap<br>Move self to uncloak zone<br>Equip self to other from GY<br>Equipped monster gain ATK
             </td>
-            <td valign="center" align="center">
-                <b>1-3x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -235,9 +202,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Search Spell<br>Fix hand upon banished
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
             </td>
         </tr>
         <tr>
@@ -256,9 +220,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Send 1 Draw 2 Quick-play Spell<br>Send 1 Spell/Trap to recover itself
             </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -275,9 +236,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Revive Quick-play Spell<br>1 time destruction prevention from GY
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
             </td>
         </tr>
         <tr>
@@ -296,9 +254,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Fusion using hand, field and/or GY<br>Able to use material from Deck when going 2nd<br>banish other Spell/Trap from GY to recover self
             </td>
-            <td valign="center" align="center">
-                <b>1-3x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -316,9 +271,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
                 Target negate monster<br>Reduce target stat to 0<br>Prevent target from using as material<br>When destroyed by opponent, set self
             </td>
-            <td valign="center" align="center">
-                <b>0-2x</b>
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -335,9 +287,6 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 Shuffle Targeted Spell/Trap to Deck<br>Can set self or summon monster when destroyed
-            </td>
-            <td valign="center" align="center">
-                <b>1-3x</b>
             </td>
         </tr>
 </table>
