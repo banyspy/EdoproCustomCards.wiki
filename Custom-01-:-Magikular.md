@@ -54,10 +54,10 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td valign="center" align="center">
 
-<b>`🟡` Search</b><br>
-<b>`🟠` Revive</b><br>
-<b>`🟢` Become Equip Card</b><br>
-<b>`⚪` Battle Protection</b>
+`🟡` Search<br>
+`🟠` Revive<br>
+`🟢` Become Equip Card<br>
+`⚪` Battle Protection
             </td>
         </tr>
         <tr>
@@ -76,10 +76,10 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 
-<b>`🟠` Summon from Deck</b><br>
-<b>`🟢` Add from GY to hand</b><br>
-<b>`🟢` Become Equip Card</b><br>
-<b>`⚪` Effect Destruction Protection</b>
+`🟠` Summon from Deck<br>
+`🟢` Add from GY to hand<br>
+`🟢` Become Equip Card<br>
+`⚪` Effect Destruction Protection
 </b>
             </td>
         </tr>
@@ -99,7 +99,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </b>
             </td>
             <td align="center">
-                Special Summon Self<br>Shuffle opponent monster<br>Equip self to other from GY<br>Quick shuffle when equip
+
+`🟠` Special Summon Self<br>
+`🔴` Shuffle opponent monster<br>
+`🟡` Search when sent from Monster zone<br>
+`🟢` Become Equip Card<br>
+`🟣` Quick shuffle when equip
             </td>
         </tr>
         <tr>
@@ -112,7 +117,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <b>
 
-**`🟠 Extender`**<br>**`🔴 Defense Breaker`**<br>**`🟣 End Board`**
+**`🟠 Extender`**<br>
+**`🔴 Defense Breaker`**<br>
+**`🟣 End Board`**
 </b>
             </td>
             <td align="center">
