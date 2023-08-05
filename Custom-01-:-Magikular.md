@@ -8,17 +8,22 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 🔴🟠🟡🟢🔵🟣🟤⚫⚪
 <table>
         <tr>
-            <td valign="center" align="center">
+            <td valign="center" align="center" rowspan="2">
                 Card Image
             </td>
-            <td align="center">
+            <td align="center" rowspan="2">
                 Name & Card ID
             </td>
             <td align="center" colspan="2">
                 Card Role
             </td>
-            <td align="center">
-                Short Effect Summary
+        </tr>
+        <tr>
+            <td valign="center" align="center" height="5px">
+                <b>Main Role</b>
+            </td>
+            <td valign="center" align="center" height="5px">
+                <b>Effect Summary</b>
             </td>
         </tr>
         <tr>
@@ -32,36 +37,27 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
                 ===============
             </td>
             <td align="center">
-                =====================
-            </td>
-            <td align="center">
                 =====================================
             </td>
         </tr>
         <tr>
-            <td valign="center" align="center" rowspan="2">
+            <td valign="center" align="center">
                 <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360001.png?raw=true">
             </td>
-            <td valign="center" align="center" rowspan="2">
+            <td valign="center" align="center">
                 Magikular - Ush<br><b>[ID: 655360001]</b>
             </td>
-            <td valign="center" align="center" height="5px">
-                <b>Main Role</b>
-            </td>
-            <td valign="center" align="center" height="5px">
-                <b>Effect Summary</b>
-            </td>
-            <td valign="center" align="center" rowspan="2">
-                Search on summon<br> Revive S/T from GY<br>Equip self to other from GY<br>Equipped monster cant be destroyed by battle
-            </td>
-        </tr>
-        <tr>
             <td valign="center" align="center">
 
-**`⭐ Starter`**<br>**`🟠 Extender`**
+<b>`⭐ Starter`</b><br>
+<b>`🟠 Extender`</b>
             </td>
             <td valign="center" align="center">
-<b>`🟢 Become Equip Card`</b><br><b>`⚪ Battle Protection`</b>
+
+<b>`🟡 Search`</b><br>
+<b>`🟠 Revive`</b><br>
+<b>`🟢 Become Equip Card`</b><br>
+<b>`⚪ Battle Protection`</b>
             </td>
         </tr>
         <tr>
@@ -74,11 +70,17 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <b>
 
-**`🟠 Extender`**<br>**`🟢 Recovery`**
+<b>`🟠 Extender`</b><br>
+<b>`🟢 Recovery`</b>
 </b>
             </td>
             <td align="center">
-                Recover<br> Summon S/T from deck upon sent to GY<br>Equip self to other from GY<br>Equipped monster cant be destroyed by effect
+                
+<b>`🟠 Summon from Deck upon send to GY`</b><br>
+<b>`🟢 Add from GY to hand`</b><br>
+<b>`🟢 Become Equip Card`</b><br>
+<b>`⚪ Effect Destruction Protection`</b>
+</b>
             </td>
         </tr>
         <tr>
@@ -91,7 +93,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <b>
 
-**`🟠 Extender`**<br>**`🔴 Defense Breaker`**<br>**`🟣 End Board`**
+**`🟠 Extender`**<br>
+**`🔴 Defense Breaker`**<br>
+**`🟣 End Board`**
 </b>
             </td>
             <td align="center">
