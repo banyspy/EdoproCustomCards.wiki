@@ -190,7 +190,11 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                End board piece<br>Spell/Trap negate<br>Big stat<br>Equip self to other from GY<br>Can summon self from be equip
+
+`⚫` Boost stat and cannot be destroyed by battle<br>
+`🟣` Spell/Trap negate<br>
+`🟢` Become Equip Card<br>
+`🟠` Can summon self from be equip
             </td>
         </tr>
         <tr>
@@ -203,11 +207,16 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟠 Extender`**<br>**`🟢 Recovery`**
+**`🟠 Extender`**
 </p>
             </td>
             <td align="center">
-                1 card Xyz Summon<br>Mill card from deck<br>Revive<br>Equip self to other from GY<br>Equip another monster from Deck or Extra
+
+`🟠` 1 card Xyz Summon<br>
+`🟡🟠` Mill card from deck<br>
+`🟠` Revive<br>
+`🟢` Equip self to other from GY<br>
+`🟠` Equip another monster from Deck or Extra
             </td>
         </tr>
         <tr>
@@ -224,7 +233,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Minor stat boost<br>Special Summon 2 Spell/Trap<br>Move self to uncloak zone<br>Equip self to other from GY<br>Equipped monster gain ATK
+
+`⚫` Minor stat boost<br>
+`🟠` Special Summon 2 Spell/Trap<br>
+`🟠` Move self to uncloak zone<br>
+`🟢` Equip self to other from GY<br>
+`⚫` Equipped monster gain ATK
             </td>
         </tr>
         <tr>
@@ -241,7 +255,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Search Spell<br>Fix hand upon banished
+
+`🟡` Search Spell<br>
+`🟡` Fix hand upon banished
             </td>
         </tr>
         <tr>
@@ -258,7 +274,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Send 1 Draw 2 Quick-play Spell<br>Send 1 Spell/Trap to recover itself
+
+`🟡⚪` Send 1 Draw 2<br>
+`🟢` Send 1 Spell/Trap to recover itself
             </td>
         </tr>
         <tr>
@@ -275,7 +293,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Revive Quick-play Spell<br>1 time destruction prevention from GY
+
+`🟢` Revive Quick-play Spell<br>
+`⚪` 1 time destruction prevention from GY
             </td>
         </tr>
         <tr>
@@ -292,7 +312,10 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Fusion using hand, field and/or GY<br>Able to use material from Deck when going 2nd<br>banish other Spell/Trap from GY to recover self
+
+`🟡` Fusion using hand, field and/or GY<br>
+`🟡` Able to use material from Deck when going 2nd<br>
+`🟢` banish other Spell/Trap from GY to recover self
             </td>
         </tr>
         <tr>
@@ -309,7 +332,11 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Target negate monster<br>Reduce target stat to 0<br>Prevent target from using as material<br>When destroyed by opponent, set self
+
+`🟣` Target negate monster<br>
+`🟣` Reduce target stat to 0<br>
+`🟣` Prevent target from using as material<br>
+`🟢` When destroyed by opponent, set self
             </td>
         </tr>
         <tr>
@@ -322,11 +349,14 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`🟣 End Board`**<br>**`🔴 Defense Breaker`**<br>**`⚡ Turn 0 Viable`**
+**`🟣 End Board`**<br>**`⚡ Turn 0 Viable`**
 </p>
             </td>
             <td align="center">
-                Shuffle Targeted Spell/Trap to Deck<br>Can set self or summon monster when destroyed
+
+`🟣` Shuffle Targeted Spell/Trap to Deck<br>
+`🟢` Can set self or summon monster when destroyed<br>
+`⚡` Can activated from hand by send other Spell/Trap
             </td>
         </tr>
 </table>
