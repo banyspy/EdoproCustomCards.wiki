@@ -34,7 +34,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
                 ===============
             </td>
             <td align="center">
-                ===============
+                =====================
             </td>
             <td align="center">
                 =====================================
@@ -54,10 +54,10 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td valign="center" align="center">
 
-<b>`🟡 Search`</b><br>
-<b>`🟠 Revive`</b><br>
-<b>`🟢 Become Equip Card`</b><br>
-<b>`⚪ Battle Protection`</b>
+<b>🟡 Search</b><br>
+<b>🟠 Revive</b><br>
+<b>🟢 Become Equip Card</b><br>
+<b>⚪ Battle Protection</b>
             </td>
         </tr>
         <tr>
@@ -76,10 +76,10 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
                 
-<b>`🟠 Summon from Deck upon send to GY`</b><br>
-<b>`🟢 Add from GY to hand`</b><br>
-<b>`🟢 Become Equip Card`</b><br>
-<b>`⚪ Effect Destruction Protection`</b>
+<b>🟠 Summon from Deck</b><br>
+<b>🟢 Add from GY to hand</b><br>
+<b>🟢 Become Equip Card</b><br>
+<b>⚪ Effect Destruction Protection</b>
 </b>
             </td>
         </tr>
