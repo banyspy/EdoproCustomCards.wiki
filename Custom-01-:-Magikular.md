@@ -173,7 +173,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 `⚪` Target protection<br>
 `🟡` Search upon destroyed<br>
 `🟢` Become Equip Card<br>
-`⚫` Equipped monster can attack all monster
+`⚫` Equipped monster can attack all once
             </td>
         </tr>
         <tr>
@@ -191,7 +191,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
 
-`⚫` Boost stat and cannot be destroyed by battle<br>
+`⚫` Boost stat and battle immune<br>
 `🟣` Spell/Trap negate<br>
 `🟢` Become Equip Card<br>
 `🟠` Can summon self from be equip
@@ -314,8 +314,8 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
 
 `🟡` Fusion using hand, field and/or GY<br>
-`🟡` Able to use material from Deck when going 2nd<br>
-`🟢` banish other Spell/Trap from GY to recover self
+`🟡` Use material from Deck when going 2nd<br>
+`🟢` banish other S/T from GY to recover self
             </td>
         </tr>
         <tr>
@@ -354,9 +354,9 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             </td>
             <td align="center">
 
-`🟣` Shuffle Targeted Spell/Trap to Deck<br>
-`🟢` Can set self or summon monster when destroyed<br>
-`⚡` Can activated from hand by send other Spell/Trap
+`🟣` Shuffle Spell/Trap to Deck<br>
+`🟢` Set self or summon monster when destroyed<br>
+`⚡` Activated from hand by send other S/T
             </td>
         </tr>
 </table>
