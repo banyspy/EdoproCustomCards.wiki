@@ -101,7 +101,7 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td align="center">
 
 `🟠` Special Summon Self<br>
-`🔴` Shuffle opponent monster<br>
+`🔴` Shuffle opponent Monster<br>
 `🟡` Search when sent from Monster zone<br>
 `🟢` Become Equip Card<br>
 `🟣` Quick shuffle when equip
@@ -123,7 +123,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </b>
             </td>
             <td align="center">
-                Special Summon Self<br>Shuffle opponent Spell/Trap<br>Equip self to other from GY<br>Quick shuffle when equip
+
+`🟠` Special Summon Self<br>
+`🔴` Shuffle opponent Spell/Trap<br>
+`🟡` Search when sent from Monster zone<br>
+`🟢` Become Equip Card<br>
+`🟣` Quick shuffle when equip
             </td>
         </tr>
         <tr>
@@ -136,11 +141,17 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
             <td valign="center" align="center">
                 <p>
 
-**`⭐ Searcher`**<br>**`🔴 Defense Breaker`**<br>**`🟢 Recovery`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
+**`⭐ Searcher`**<br>**`🔴 Defense Breaker`**<br>**`🟣 End Board`**<br>**`⚫ Game Ender`**
 </p>
             </td>
             <td align="center">
-                Pendulum effect search<br>Ritual Summon self<br>Recover upon summon<br>Quick Bounce<br>Equip self to other from GY or Extra<br>Grant stat boost effect when equip
+
+`🟡` Pendulum effect search<br>
+`🟠` Ritual Summon self<br>
+`🔴🟣` Quick Bounce<br>
+`🟢` Recover upon summon<br>
+`🟢` Become Equip Card<br>
+`⚫` Grant stat boost effect when equip
             </td>
         </tr>
         <tr>
@@ -157,7 +168,12 @@ Magikular is an archetype that made behind the idea of summon spell/trap and uti
 </p>
             </td>
             <td align="center">
-                Can be summoned off Magikular Fusion<br>Recycle<br>Target protection<br>Search upon destroyed<br>Equip self to other from GY<br>Equipped monster can attack all monster
+
+`🔵` Recycle<br>
+`⚪` Target protection<br>
+`🟡` Search upon destroyed<br>
+`🟢` Become Equip Card<br>
+`⚫` Equipped monster can attack all monster
             </td>
         </tr>
         <tr>
