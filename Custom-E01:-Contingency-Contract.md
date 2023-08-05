@@ -117,7 +117,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Extra Draw I
             </td>
             <td valign="center">
-                ⚫⚪⚪
+
+`⚫⚪⚪`
             </td>
             <td valign="center">
                 Opponent draw extra 1 card in Draw Phase
@@ -128,7 +129,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Extra Draw II
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center">
                 Opponent draw extra 2 cards in Draw Phase
@@ -139,7 +141,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Extra Draw III
             </td>
             <td valign="center">
-                🔴🔴🔴
+
+`🔴🔴🔴`
             </td>
             <td valign="center">
                 Opponent draw extra 3 cards in Draw Phase
@@ -154,7 +157,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Strengthen I
             </td>
             <td valign="center">
-                ⚫⚪⚪
+
+`⚫⚪⚪`
             </td>
             <td valign="center">
                 Your opponent monster's ATK/DEF +20%
@@ -165,7 +169,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Strengthen II
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center">
                 Your opponent monster's ATK/DEF +30%
@@ -176,7 +181,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Strengthen III
             </td>
             <td valign="center">
-                🔴🔴🔴
+
+`🔴🔴🔴`
             </td>
             <td valign="center">
                 Your opponent monster's ATK/DEF +50%
@@ -191,7 +197,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Weaken I
             </td>
             <td valign="center">
-                ⚫⚪⚪
+
+`⚫⚪⚪`
             </td>
             <td valign="center">
                 Your monster's ATK/DEF -20%
@@ -202,7 +209,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Weaken II
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center">
                 Your monster's ATK/DEF -30%
@@ -213,7 +221,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Weaken III
             </td>
             <td valign="center">
-                🔴🔴🔴
+
+`🔴🔴🔴`
             </td>
             <td valign="center">
                 Your monster's ATK/DEF -50%
@@ -228,7 +237,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Targeting Detection
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center" align="center">
                 Once per turn, your first card or effect<br> that target your opponent's monster that<br> will be resolved will be negated
@@ -243,7 +253,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Struggle
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center" align="center">
                 Each monster your opponent control<br>cannot be destroyed by battle once per turn 
@@ -258,7 +269,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Tactical Defense
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center" align="center">
                 Each monster your opponent control<br>cannot be destroyed by card effect once per turn 
@@ -273,7 +285,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Unyielding Command
             </td>
             <td valign="center">
-                🔴🔴🔴
+
+`🔴🔴🔴`
             </td>
             <td valign="center" align="center">
                 Your first card effect that will be<br>resolved each turn is negated
@@ -288,7 +301,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Extra life I
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center">
                 1 Extra Lifes
@@ -299,7 +313,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Extra life II
             </td>
             <td valign="center">
-                🔴🔴🔴
+
+`🔴🔴🔴`
             </td>
             <td valign="center">
                 2 Extra Lifes
@@ -323,7 +338,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Harsh Terrain I-A
             </td>
             <td valign="center">
-                ⚫⚪⚪
+
+`⚫⚪⚪`
             </td>
             <td valign="center">
                 Select 1 of your Main Monster zone. It become unusable.
@@ -334,7 +350,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Harsh Terrain I-B
             </td>
             <td valign="center">
-                ⚫⚪⚪
+
+`⚫⚪⚪`
             </td>
             <td valign="center">
                 Select 1 of your Spell/Trap zone. It become unusable.
@@ -345,7 +362,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Harsh Terrain II
             </td>
             <td valign="center">
-                🟤🟤⚪
+
+`🟤🟤⚪`
             </td>
             <td valign="center">
                 Select 1 each of your Main Monster zone and Spell/Trap zone.<br>They become unusable.
@@ -360,7 +378,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Uncontrollable Fury
             </td>
             <td valign="center">
-                ⚫⚪⚪
+
+`⚫⚪⚪`
             </td>
             <td valign="center" align="center">
                 Your monster must attack,if able
@@ -375,7 +394,8 @@ Here are summarize of all risk you can chosen, their Risk count and effect<br>
                 Glorious Headstart
             </td>
             <td valign="center">
-                🔴🔴🔴
+
+`🔴🔴🔴`
             </td>
             <td valign="center" align="center">
                 At the start of duel, your opponent can special summon 1 monster<br> from their deck or extra deck, ignoring its summoning condition.
