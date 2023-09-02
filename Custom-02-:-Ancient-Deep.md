@@ -7,20 +7,22 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
 ## Cards </summary>
 <table>
         <tr>
-            <td valign="center" align="center">
+            <td valign="center" align="center" rowspan="2">
                 Card Image
             </td>
-            <td align="center">
+            <td align="center" rowspan="2">
                 Name & Card ID
             </td>
-            <td align="center">
+            <td align="center" colspan="2">
                 Card Role
             </td>
-            <td align="center">
-                Short Effect Summary
+        </tr>
+        <tr>
+            <td valign="center" align="center" height="5px">
+                <b>Main Role</b>
             </td>
-            <td align="center">
-                Recommended<br>Ratio
+            <td valign="center" align="center" height="5px">
+                <b>Effect Summary</b>
             </td>
         </tr>
         <tr>
@@ -36,9 +38,6 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             <td align="center">
                 =====================================
             </td>
-            <td align="center">
-                =========
-            </td>
         </tr>
         <tr>
             <td valign="center" align="center">
@@ -50,14 +49,15 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             <td valign="center" align="center">
                 <p>
 
-**`⚫ Game Ender`**
+<b>`🟠 Extender`</b><br>
+<b>`⚫ Game Ender`</b>
 </p>
             </td>
             <td valign="center" align="center">
-                Can summon while you have 3 set cards<br>Boost ATK per set card<br>Can attack all monster
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
+                
+`🟠`Can summon while you have 3 set cards<br>
+`⚫`Boost ATK per set card<br>
+`⚫`Can attack all monster
             </td>
         </tr>
         <tr>
@@ -70,14 +70,15 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             <td valign="center" align="center">
                 <p>
 
-**`🟣 End Board`**
+<b>`🟠 Extender`</b><br>
+<b>`🟣 End Board`</b>
 </p>
             </td>
             <td valign="center" align="center">
-                Can summon while you have 4 set cards<br>Protect Set card<br>Omni negate
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+                
+`🟠`Can summon while you have 4 set cards<br>
+`🟣`Protect Set card<br>
+`🟣`Omni negate
             </td>
         </tr>
         <tr>
@@ -90,14 +91,16 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
             <td valign="center" align="center">
                 <p>
 
-**`🔴 Defense Breaker`**<br>**`🟣 End Board`**
+<b>`🟠 Extender`</b><br>
+<b>`🔴 Defense Breaker`</b><br>
+<b>`🟣 End Board`</b>
 </p>
             </td>
             <td valign="center" align="center">
-                Can summon while you have 3 set cards<br>Untargetable<br>Free target destruction
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+                
+`🟠`Can summon while you have 3 set cards<br>
+`🟣`Untargetable<br>
+`🔴🟣`Free target destruction
             </td>
         </tr>
         <tr>
@@ -114,10 +117,9 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
 </p>
             </td>
             <td valign="center" align="center">
-                On summon boost self stat and search cards from Deck<br>WATER lock for entire duel
-            </td>
-            <td valign="center" align="center">
-                <b>3x</b>
+                
+`🟡`On summon boost self stat and search cards from Deck<br>
+`😭`WATER lock for entire duel
             </td>
         </tr>
         <tr>
@@ -134,10 +136,9 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
 </p>
             </td>
             <td valign="center" align="center">
-                Search Spell<br>Summon or add from Deck when destroyed
-            </td>
-            <td valign="center" align="center">
-                <b>3x</b>
+                
+`🟡`Search Spell<br>
+`🟢`Summon or add from Deck when destroyed
             </td>
         </tr>
         <tr>
@@ -154,10 +155,9 @@ Archetype originate by **[Tongatapu](https://www.reddit.com/user/Tongatapu/)** f
 </p>
             </td>
             <td valign="center" align="center">
-                Disruption by Set to your field<br>Summon or add from Deck when destroyed
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
+                
+`🟣`Disruption by Set to your field<br>
+`🟡`Summon or add from Deck when destroyed
             </td>
         </tr>
 </table>
