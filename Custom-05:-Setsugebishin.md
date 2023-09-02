@@ -42,7 +42,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360081.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360081.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Setsugebishin the Amethyst<br><b>[ID: 655360081]</b>
@@ -62,7 +62,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360082.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360082.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Setsugebishin the Wind Sword<br><b>[ID: 655360082]</b>
@@ -102,7 +102,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360084.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360084.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Setsugebishin the Floral Sea<br><b>[ID: 655360084]</b>
@@ -122,7 +122,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360085.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360085.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Setsugebishin the Rose Queen<br><b>[ID: 655360085]</b>
@@ -142,10 +142,10 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360086.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360086.png?raw=true">
             </td>
             <td valign="center" align="center">
-                Setsugebishin the Floren<br><b>[ID: 65536006=86]</b>
+                Setsugebishin the Floren<br><b>[ID: 655360086]</b>
             </td>
             <td valign="center" align="center">
                 <p>
@@ -162,7 +162,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360087.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360087.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Floral Scenery<br><b>[ID: 655360087]</b>
@@ -182,7 +182,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360088.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360088.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Rank-Up-Magic The Night Shine<br><b>[ID: 655360088]</b>
@@ -202,7 +202,7 @@ Archetype originate by [**AriesZarc**](https://www.deviantart.com/arieszarc) fro
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360089.jpg?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655360089.png?raw=true">
             </td>
             <td valign="center" align="center">
                 Moon Sublimation<br><b>[ID: 655360089]</b>
