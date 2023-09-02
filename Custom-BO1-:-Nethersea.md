@@ -192,7 +192,7 @@ Archetype has high flexibility and versatile. Being able to use their effect and
         </tr>
         <tr>
             <td valign="center" align="center">
-                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655369008.png?raw=true">
+                <img width="150px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655369013.png?raw=true">
             </td>
             <td valign="center" align="center">
                 The Endspeaker, Will of We Many<br><b>[ID: 655369008]</b>
@@ -288,5 +288,28 @@ Archetype has high flexibility and versatile. Being able to use their effect and
 `⚡` Can activated from hand by tributed
             </td>
         </tr>
+</table>
+</details>
+
+<details open>
+<summary>
+
+## Alternative card image </summary>
+<table align="center">
+        <tr>
+            <td align="center" colspan="2">
+                The Endspeaker, Will of We Many
+            </td>
+       </tr>
+       <tr>
+            <td valign="center" align="center">
+                <img width="300px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655369013.png?raw=true">
+<br><b>[ID: 655369013]</b>
+            </td>
+            <td valign="center" align="center">
+                <img width="300px" height="100%" src="https://github.com/banyspy/EdoproCustomCards/blob/main/pics/655369008.png?raw=true">
+<br><b>[ID: 655369008]</b>
+            </td>
+       </tr>
 </table>
 </details>
