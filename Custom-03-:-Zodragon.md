@@ -6,21 +6,24 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 
 ## Cards </summary>
 <table>
+        <table>
         <tr>
-            <td valign="center" align="center">
+            <td valign="center" align="center" rowspan="2">
                 Card Image
             </td>
-            <td align="center">
+            <td align="center" rowspan="2">
                 Name & Card ID
             </td>
-            <td align="center">
+            <td align="center" colspan="2">
                 Card Role
             </td>
-            <td align="center">
-                Short Effect Summary
+        </tr>
+        <tr>
+            <td valign="center" align="center" height="5px">
+                <b>Main Role</b>
             </td>
-            <td align="center">
-                Recommended<br>Ratio
+            <td valign="center" align="center" height="5px">
+                <b>Effect Summary</b>
             </td>
         </tr>
         <tr>
@@ -35,9 +38,6 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
             </td>
             <td align="center">
                 =====================================
-            </td>
-            <td align="center">
-                =========
             </td>
         </tr>
         <tr>
@@ -54,10 +54,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Search on summon<br>Archetypal lock
-            </td>
-            <td valign="center" align="center">
-                <b>3x</b>
+                
+`🟠⚡`Quick dump Extra to summon self<br>
+`🟡`Search on summon<br>
+`🔒`Archetypal lock
             </td>
         </tr>
         <tr>
@@ -74,10 +74,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Recover on summon<br>Archetypal lock
-            </td>
-            <td valign="center" align="center">
-                <b>3x</b>
+                
+`🟠⚡`Quick dump Extra to summon self<br>
+`🟢`Recover on summon<br>
+`🔒`Archetypal lock
             </td>
         </tr>
         <tr>
@@ -90,14 +90,14 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
             <td valign="center" align="center">
                 <p>
 
-**`⭐ Starter`**<br>**`🟠 Extender`**<br>**`⚫ Inflict Damage`**<br>**`⚡ Turn 0 Viable`**
+**`⭐ Starter`**<br>**`🟠 Extender`**<br>**`🔥 Inflict Damage`**<br>**`⚡ Turn 0 Viable`**
 </p>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Burn on summon<br>Archetypal lock
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+                
+`🟠⚡`Quick dump Extra to summon self<br>
+`🔥`Burn on summon<br>
+`🔒`Archetypal lock
             </td>
         </tr>
         <tr>
@@ -114,10 +114,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-                Quick dump Extra to summon self<br>Pierce attack<br>Archetypal lock
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+                
+`🟠⚡`Quick dump Extra to summon self<br>
+`🔨`Pierce attack<br>
+`🔒`Archetypal lock
             </td>
         </tr>
         <tr>
@@ -134,10 +134,9 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Detach 1 Draw 1<br>Search upon sent to GY
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+               
+`🟡`Detach 1 Draw 1<br>
+`🟡`Search upon sent to GY
             </td>
         </tr>
         <tr>
@@ -154,10 +153,9 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Detach 1 Attack all monster<br>Negate 1 face-up card upon sent to GY
-            </td>
-            <td valign="center" align="center">
-                <b>1-3x</b>
+               
+`⚫`Detach 1 Attack all monster<br>
+`🔴🟣`Negate 1 face-up card upon sent to GY
             </td>
         </tr>
         <tr>
@@ -170,14 +168,13 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
             <td valign="center" align="center">
                 <p>
 
-**`⚫ Inflict Damage`**<br>**`🔴 Defense Breaker`**<br>**`🟣 Interuption`**
+**`🔥 Inflict Damage`**<br>**`🔴 Defense Breaker`**<br>**`🟣 Interuption`**
 </p>
             </td>
             <td valign="center" align="center">
-               Detach 1 Burn<br>Destroy 1 card upon sent to GY
-            </td>
-            <td valign="center" align="center">
-                <b>1-3x</b>
+               
+`🔥`Detach 1 Burn<br>
+`🔴🟣`Destroy 1 card upon sent to GY
             </td>
         </tr>
         <tr>
@@ -194,10 +191,9 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Detach 1 Shuffle to deck and draw<br>Return 1 card to hand upon sent to GY
-            </td>
-            <td valign="center" align="center">
-                <b>1-3x</b>
+               
+`🔵🟡`Detach 1 Shuffle to deck and draw<br>
+`🔴🟣`Return 1 card to hand upon sent to GY
             </td>
         </tr>
         <tr>
@@ -214,10 +210,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Xyz on top of other Xyz<br>Quick detach 1 dump Extra<br>Shuffle 3 cards from any GY upon sent to GY
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+               
+`🟠`Xyz on top of other Xyz<br>
+`🔴🟣`Quick detach 1 dump Extra<br>
+`🔵🟣`Shuffle 3 cards from any GY upon sent to GY
             </td>
         </tr>
         <tr>
@@ -234,10 +230,9 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Dump extra and draw 1<br>Banish other card from GY to add self back to hand
-            </td>
-            <td valign="center" align="center">
-                <b>3x</b>
+               
+`🟡`Dump extra and draw 1<br>
+`🟢`Banish other card from GY to add self back to hand
             </td>
         </tr>
         <tr>
@@ -254,10 +249,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Target banish<br>Banish other card from GY to add self back to hand<br>Can activate from hand
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+               
+`🔴🟣`Target banish<br>
+`🟢`Banish other card from GY to add self back to hand<br>
+`⚡`Can activate from hand
             </td>
         </tr>
         <tr>
@@ -274,10 +269,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Target GY banish<br>Banish other card from GY to add self back to hand<br>Can activate from hand
-            </td>
-            <td valign="center" align="center">
-                <b>2-3x</b>
+               
+`🔴🟣`Target GY banish<br>
+`🟢`Banish other card from GY to add self back to hand<br>
+`⚡`Can activate from hand
             </td>
         </tr>
         <tr>
@@ -294,10 +289,10 @@ Archetype originate by [**Tongatapu**](https://www.reddit.com/user/Tongatapu/) f
 </p>
             </td>
             <td valign="center" align="center">
-               Destruction protection for turn<br>Banish other card from GY to add self back to hand<br>Can activate from hand
-            </td>
-            <td valign="center" align="center">
-                <b>1-2x</b>
+               
+`⚪`Destruction protection for turn<br>
+`🟢`Banish other card from GY to add self back to hand<br>
+`⚡`Can activate from hand
             </td>
         </tr>
 </table>
