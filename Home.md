@@ -15,5 +15,9 @@ Custom cards separate by category as shown below.
 * [**Sky Striker**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-12-:-Sky-Striker) - Sky Striker is a control deck. Utilizing tag between monsters for effects and use extra monster zone. These card arts and their original effects are made by [**SlackerMagician**](https://www.deviantart.com/slackermagician), while I just script them.
 * [**Traptrix**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-20-:-Traptrix) - Traptrix is Insect/Plant archetype that utilize "Hole" normal trap cards, they have midrange playstyle.
 
+### Boss
+
+To be made.
+
 #### Miscellaneous
 * [**Duel Altering**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-21-:-Duel-Altering) - Cards that arn't meant to be used as a fair or ordinary card. Depending on the card, they are either used as either change the game rule completely, or to test various stuff for cards interaction, or just simply outright cheating.
