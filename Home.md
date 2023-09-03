@@ -1,4 +1,4 @@
-### Custom card
+## Custom card
 Custom cards separate by category as shown below.
 
 #### Original Archetype
@@ -22,3 +22,158 @@ To be made.
 
 #### Miscellaneous
 * [**Duel Altering**](https://github.com/banyspy/EdoproCustomCards/wiki/Custom-21-:-Duel-Altering) - Cards that arn't meant to be used as a fair or ordinary card. Depending on the card, they are either used as either change the game rule completely, or to test various stuff for cards interaction, or just simply outright cheating.
+
+## Tier List
+
+To be made
+
+<table>
+        <tr>
+            <td valign="center" align="center">
+                Tier
+            </td>
+            <td valign="center" align="center" colspan="5">
+                Archetype/Serie
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                ======
+            </td>
+            <td align="center">
+                ===============
+            </td>
+            <td align="center">
+                ===============
+            </td>
+            <td align="center">
+                ===============
+            </td>
+            <td align="center">
+                ===============
+            </td>
+            <td align="center">
+                ===============
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <b>EX</b>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <b>S</b>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <b>A</b>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <b>B</b>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <b>C</b>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" align="center">
+                <b>D</b>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+            <td valign="center" align="center">
+                <p><p>
+            </td>
+        </tr>
+</table>
