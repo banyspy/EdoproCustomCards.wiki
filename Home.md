@@ -21,8 +21,11 @@ Archetype made to be the pinnacle of its playstyle. Aside from its own strength,
 ### [C] Imported card
 Archetype that is directly imported from other creator. The difference from other category is that these cards are pre-made in term of playability with simulator too but they are either not playable with EDOPRO or other issue, so it has its own category, as it is more like a collaboration with other creator instead.<br>
 
-* **Generic cards** *To be made* 
-* **Generic cards** *To be made* 
+* **NGNL** *To be made* 
+* **YuYuYu** *To be made*
+* **HN** *To be made* 
+* **OTON** *To be made* 
+* **RE:C** *To be made* 
 
 ### [D] Support/Generic
 Support card for existing archetype, or support for any card type or play style in general.
