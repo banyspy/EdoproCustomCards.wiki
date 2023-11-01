@@ -26,6 +26,7 @@ Archetype that is directly imported from other creator. The difference from othe
 * **HN** *To be made* 
 * **OTON** *To be made* 
 * **RE:C** *To be made* 
+* **DAL** *To be made* 
 
 ### [D] Support/Generic
 Support card for existing archetype, or support for any card type or play style in general.
